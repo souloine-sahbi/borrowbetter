@@ -21,3 +21,11 @@ class ErreurServeur extends Failure {
 
   final String? code;
 }
+
+class DatesInvalides extends Failure {
+  const new();
+}
+
+class ConflitDeDisponibilite extends Failure {
+  const new();
+}
