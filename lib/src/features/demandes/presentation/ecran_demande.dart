@@ -169,26 +169,27 @@ class _EtatFormulaireDemande extends ConsumerState<_FormulaireDemande> {
           controller: _message,
           maxLines: 4,
           maxLength: 300,
-          decoration: decorationChamp(
-            libelle: textes.demandeMessage,
-            icone: Icons.chat_bubble_outline,
-          ).copyWith(
-            prefixIcon: SizedBox(
-              width: 48,
-              child: Align(
-                alignment: Alignment.topCenter,
-                child: Padding(
-                  padding: const EdgeInsets.only(top: Espacements.m),
-                  child: Icon(Icons.chat_bubble_outline),
+          decoration:
+              decorationChamp(
+                libelle: textes.demandeMessage,
+                icone: Icons.chat_bubble_outline,
+              ).copyWith(
+                prefixIcon: const SizedBox(
+                  width: 48,
+                  child: Align(
+                    alignment: Alignment.topCenter,
+                    child: Padding(
+                      padding: EdgeInsets.only(top: Espacements.m),
+                      child: Icon(Icons.chat_bubble_outline),
+                    ),
+                  ),
+                ),
+                prefixIconConstraints: const BoxConstraints(
+                  minWidth: 48,
+                  minHeight: 48,
+                  maxWidth: 48,
                 ),
               ),
-            ),
-            prefixIconConstraints: const BoxConstraints(
-              minWidth: 48,
-              minHeight: 48,
-              maxWidth: 48,
-            ),
-          ),
         ),
         const SizedBox(height: Espacements.l),
         BoutonPrincipal(
