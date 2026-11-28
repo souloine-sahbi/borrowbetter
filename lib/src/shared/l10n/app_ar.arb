@@ -183,5 +183,19 @@
   ,"demandeNbJours": "{n, plural, =1{يوم واحد} other{{n} أيام}}"
   ,"demandeMessage": "رسالة إلى المالك (اختياري)"
   ,"demandeEnvoyer": "إرسال الطلب"
-  ,"demandeEnvoyee": "تم إرسال الطلب"
+  ,"demandeEnvoyee": "تم إرسال الطلب",
+  "detailDemandeTitre": "تفاصيل الطلب",
+  "demandeObjet": "الغرض",
+  "demandeEmprunteur": "المستعير",
+  "demandeDates": "التواريخ",
+  "demandeAdresse": "عنوان التسليم",
+  "demandeAccepter": "قبول",
+  "demandeRefuser": "رفض",
+  "demandeAnnuler": "إلغاء الطلب",
+  "demandeMarquerRemis": "تأكيد التسليم",
+  "demandeMarquerRendu": "تأكيد الإرجاع",
+  "demandeConfirmerRefuser": "رفض هذا الطلب؟",
+  "demandeConfirmerAnnuler": "إلغاء هذا الطلب؟",
+  "demandeConfirmer": "تأكيد",
+  "demandeRetour": "رجوع"
 }

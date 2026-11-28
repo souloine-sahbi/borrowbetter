@@ -541,4 +541,46 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get demandeEnvoyee => 'تم إرسال الطلب';
+
+  @override
+  String get detailDemandeTitre => 'تفاصيل الطلب';
+
+  @override
+  String get demandeObjet => 'الغرض';
+
+  @override
+  String get demandeEmprunteur => 'المستعير';
+
+  @override
+  String get demandeDates => 'التواريخ';
+
+  @override
+  String get demandeAdresse => 'عنوان التسليم';
+
+  @override
+  String get demandeAccepter => 'قبول';
+
+  @override
+  String get demandeRefuser => 'رفض';
+
+  @override
+  String get demandeAnnuler => 'إلغاء الطلب';
+
+  @override
+  String get demandeMarquerRemis => 'تأكيد التسليم';
+
+  @override
+  String get demandeMarquerRendu => 'تأكيد الإرجاع';
+
+  @override
+  String get demandeConfirmerRefuser => 'رفض هذا الطلب؟';
+
+  @override
+  String get demandeConfirmerAnnuler => 'إلغاء هذا الطلب؟';
+
+  @override
+  String get demandeConfirmer => 'تأكيد';
+
+  @override
+  String get demandeRetour => 'رجوع';
 }

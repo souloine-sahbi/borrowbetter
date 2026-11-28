@@ -183,5 +183,19 @@
   ,"demandeNbJours": "{n, plural, =1{1 day} other{{n} days}}"
   ,"demandeMessage": "Message to the owner (optional)"
   ,"demandeEnvoyer": "Send request"
-  ,"demandeEnvoyee": "Request sent"
+  ,"demandeEnvoyee": "Request sent",
+  "detailDemandeTitre": "Request details",
+  "demandeObjet": "Item",
+  "demandeEmprunteur": "Borrower",
+  "demandeDates": "Dates",
+  "demandeAdresse": "Handover address",
+  "demandeAccepter": "Accept",
+  "demandeRefuser": "Decline",
+  "demandeAnnuler": "Cancel request",
+  "demandeMarquerRemis": "Mark as handed over",
+  "demandeMarquerRendu": "Mark as returned",
+  "demandeConfirmerRefuser": "Decline this request?",
+  "demandeConfirmerAnnuler": "Cancel this request?",
+  "demandeConfirmer": "Confirm",
+  "demandeRetour": "Back"
 }

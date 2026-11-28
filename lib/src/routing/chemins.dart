@@ -15,11 +15,13 @@ abstract final class Chemins {
   static const objet = '/objet/:id';
   static const modifierObjet = '/objet/:id/modifier';
   static const demanderObjet = '/objet/:id/demander';
+  static const demande = '/demande/:id';
 
   /// Adresses concrètes.
   static String detailObjet(String id) => '/objet/$id';
   static String editerObjet(String id) => '/objet/$id/modifier';
   static String nouvelleDemande(String objetId) => '/objet/$objetId/demander';
+  static String detailDemande(String id) => '/demande/$id';
   static String signalerObjet(String id) => Uri(
     path: signalement,
     queryParameters: {'type': 'objet', 'id': id},

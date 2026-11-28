@@ -546,4 +546,46 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get demandeEnvoyee => 'Demande envoyée';
+
+  @override
+  String get detailDemandeTitre => 'Détails de la demande';
+
+  @override
+  String get demandeObjet => 'Objet';
+
+  @override
+  String get demandeEmprunteur => 'Emprunteur';
+
+  @override
+  String get demandeDates => 'Dates';
+
+  @override
+  String get demandeAdresse => 'Adresse de remise';
+
+  @override
+  String get demandeAccepter => 'Accepter';
+
+  @override
+  String get demandeRefuser => 'Refuser';
+
+  @override
+  String get demandeAnnuler => 'Annuler la demande';
+
+  @override
+  String get demandeMarquerRemis => 'Marquer comme remis';
+
+  @override
+  String get demandeMarquerRendu => 'Marquer comme rendu';
+
+  @override
+  String get demandeConfirmerRefuser => 'Refuser cette demande ?';
+
+  @override
+  String get demandeConfirmerAnnuler => 'Annuler cette demande ?';
+
+  @override
+  String get demandeConfirmer => 'Confirmer';
+
+  @override
+  String get demandeRetour => 'Retour';
 }

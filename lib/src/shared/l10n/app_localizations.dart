@@ -1119,6 +1119,90 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Demande envoyée'**
   String get demandeEnvoyee;
+
+  /// No description provided for @detailDemandeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Détails de la demande'**
+  String get detailDemandeTitre;
+
+  /// No description provided for @demandeObjet.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objet'**
+  String get demandeObjet;
+
+  /// No description provided for @demandeEmprunteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Emprunteur'**
+  String get demandeEmprunteur;
+
+  /// No description provided for @demandeDates.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dates'**
+  String get demandeDates;
+
+  /// No description provided for @demandeAdresse.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse de remise'**
+  String get demandeAdresse;
+
+  /// No description provided for @demandeAccepter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accepter'**
+  String get demandeAccepter;
+
+  /// No description provided for @demandeRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser'**
+  String get demandeRefuser;
+
+  /// No description provided for @demandeAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler la demande'**
+  String get demandeAnnuler;
+
+  /// No description provided for @demandeMarquerRemis.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme remis'**
+  String get demandeMarquerRemis;
+
+  /// No description provided for @demandeMarquerRendu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme rendu'**
+  String get demandeMarquerRendu;
+
+  /// No description provided for @demandeConfirmerRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser cette demande ?'**
+  String get demandeConfirmerRefuser;
+
+  /// No description provided for @demandeConfirmerAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler cette demande ?'**
+  String get demandeConfirmerAnnuler;
+
+  /// No description provided for @demandeConfirmer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer'**
+  String get demandeConfirmer;
+
+  /// No description provided for @demandeRetour.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retour'**
+  String get demandeRetour;
 }
 
 class _AppLocalizationsDelegate

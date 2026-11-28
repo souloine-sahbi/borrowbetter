@@ -195,5 +195,19 @@
   ,"@demandeNbJours": {"placeholders": {"n": {"type": "int"}}}
   ,"demandeMessage": "Message au propriétaire (facultatif)"
   ,"demandeEnvoyer": "Envoyer la demande"
-  ,"demandeEnvoyee": "Demande envoyée"
+  ,"demandeEnvoyee": "Demande envoyée",
+  "detailDemandeTitre": "Détails de la demande",
+  "demandeObjet": "Objet",
+  "demandeEmprunteur": "Emprunteur",
+  "demandeDates": "Dates",
+  "demandeAdresse": "Adresse de remise",
+  "demandeAccepter": "Accepter",
+  "demandeRefuser": "Refuser",
+  "demandeAnnuler": "Annuler la demande",
+  "demandeMarquerRemis": "Marquer comme remis",
+  "demandeMarquerRendu": "Marquer comme rendu",
+  "demandeConfirmerRefuser": "Refuser cette demande ?",
+  "demandeConfirmerAnnuler": "Annuler cette demande ?",
+  "demandeConfirmer": "Confirmer",
+  "demandeRetour": "Retour"
 }
