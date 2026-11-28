@@ -182,5 +182,7 @@
   },
   "aProposFermer": "Fermer",
   "profilMesEmprunts": "Mes emprunts",
-  "profilMesObjets": "Mes objets"
+  "profilMesObjets": "Mes objets",
+  "erreurDatesInvalides": "Les dates choisies ne sont pas valides.",
+  "erreurConflitDisponibilite": "Ces dates sont déjà prises pour cet objet."
 }

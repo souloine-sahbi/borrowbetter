@@ -501,4 +501,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get profilMesObjets => 'Mes objets';
+
+  @override
+  String get erreurDatesInvalides => 'Les dates choisies ne sont pas valides.';
+
+  @override
+  String get erreurConflitDisponibilite =>
+      'Ces dates sont déjà prises pour cet objet.';
 }

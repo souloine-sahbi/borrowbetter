@@ -172,5 +172,7 @@
   "aProposVersion": "الإصدار {version}",
   "aProposFermer": "إغلاق",
   "profilMesEmprunts": "استعاراتي",
-  "profilMesObjets": "أغراضي"
+  "profilMesObjets": "أغراضي",
+  "erreurDatesInvalides": "التواريخ المختارة غير صالحة.",
+  "erreurConflitDisponibilite": "هذه التواريخ محجوزة مسبقًا لهذا الغرض."
 }

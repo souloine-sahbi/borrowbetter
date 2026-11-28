@@ -1053,6 +1053,18 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Mes objets'**
   String get profilMesObjets;
+
+  /// No description provided for @erreurDatesInvalides.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les dates choisies ne sont pas valides.'**
+  String get erreurDatesInvalides;
+
+  /// No description provided for @erreurConflitDisponibilite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ces dates sont déjà prises pour cet objet.'**
+  String get erreurConflitDisponibilite;
 }
 
 class _AppLocalizationsDelegate

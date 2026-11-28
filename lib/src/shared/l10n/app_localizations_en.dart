@@ -501,4 +501,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profilMesObjets => 'My items';
+
+  @override
+  String get erreurDatesInvalides => 'The selected dates are not valid.';
+
+  @override
+  String get erreurConflitDisponibilite =>
+      'These dates are already booked for this item.';
 }

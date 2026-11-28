@@ -172,5 +172,7 @@
   "aProposVersion": "Version {version}",
   "aProposFermer": "Close",
   "profilMesEmprunts": "My borrowings",
-  "profilMesObjets": "My items"
+  "profilMesObjets": "My items",
+  "erreurDatesInvalides": "The selected dates are not valid.",
+  "erreurConflitDisponibilite": "These dates are already booked for this item."
 }

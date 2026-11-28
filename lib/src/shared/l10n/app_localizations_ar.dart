@@ -497,4 +497,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get profilMesObjets => 'أغراضي';
+
+  @override
+  String get erreurDatesInvalides => 'التواريخ المختارة غير صالحة.';
+
+  @override
+  String get erreurConflitDisponibilite =>
+      'هذه التواريخ محجوزة مسبقًا لهذا الغرض.';
 }

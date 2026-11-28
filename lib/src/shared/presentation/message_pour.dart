@@ -10,7 +10,7 @@ String messagePour(AppLocalizations textes, Object erreur) {
     NonAutorise() => textes.erreurNonAutorise,
     Introuvable() => textes.erreurIntrouvable,
     ErreurServeur() => textes.erreurServeur,
-    DatesInvalides() => textes.erreurChargement,
-    ConflitDeDisponibilite() => textes.erreurChargement,
+    DatesInvalides() => textes.erreurDatesInvalides,
+    ConflitDeDisponibilite() => textes.erreurConflitDisponibilite,
   };
 }
