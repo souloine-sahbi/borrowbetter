@@ -197,5 +197,11 @@
   "demandeConfirmerRefuser": "رفض هذا الطلب؟",
   "demandeConfirmerAnnuler": "إلغاء هذا الطلب؟",
   "demandeConfirmer": "تأكيد",
-  "demandeRetour": "رجوع"
+  "demandeRetour": "رجوع",
+  "demandesActifs": "النشطة",
+  "demandesHistorique": "السجل",
+  "demandesVideEmpruntsActifs": "لا توجد استعارات جارية. ابحث عن غرض وأرسل طلبًا.",
+  "demandesVideEmpruntsHistorique": "لا توجد استعارات منتهية حتى الآن.",
+  "demandesVideRecuesActives": "لا توجد طلبات مستلمة لأغراضك.",
+  "demandesVideRecuesHistorique": "لا توجد طلبات في السجل."
 }

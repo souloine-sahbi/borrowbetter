@@ -197,5 +197,11 @@
   "demandeConfirmerRefuser": "Decline this request?",
   "demandeConfirmerAnnuler": "Cancel this request?",
   "demandeConfirmer": "Confirm",
-  "demandeRetour": "Back"
+  "demandeRetour": "Back",
+  "demandesActifs": "Active",
+  "demandesHistorique": "History",
+  "demandesVideEmpruntsActifs": "No active borrowings. Find an item and send a request.",
+  "demandesVideEmpruntsHistorique": "No completed borrowings yet.",
+  "demandesVideRecuesActives": "No requests received for your items.",
+  "demandesVideRecuesHistorique": "No requests in the history."
 }

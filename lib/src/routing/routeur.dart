@@ -3,6 +3,7 @@ import 'package:borrowbetter/src/features/auth/data/depot_auth.dart';
 import 'package:borrowbetter/src/features/auth/presentation/ecran_connexion.dart';
 import 'package:borrowbetter/src/features/auth/presentation/ecran_inscription.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/ecran_demande.dart';
+import 'package:borrowbetter/src/features/demandes/presentation/ecran_demandes.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/ecran_detail_demande.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_detail_objet.dart';
@@ -17,8 +18,6 @@ import 'package:borrowbetter/src/features/signalement/presentation/ecran_signale
 import 'package:borrowbetter/src/features/splash/presentation/ecran_splash.dart';
 import 'package:borrowbetter/src/routing/chemins.dart';
 import 'package:borrowbetter/src/routing/coquille_navigation.dart';
-import 'package:borrowbetter/src/routing/ecran_bientot.dart';
-import 'package:borrowbetter/src/shared/l10n/app_localizations.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -133,9 +132,7 @@ final routeurProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: Chemins.demandes,
-                builder: (context, state) => EcranBientot(
-                  titre: AppLocalizations.of(context).barreDemandes,
-                ),
+                builder: (context, state) => const EcranDemandes(),
               ),
             ],
           ),

@@ -1203,6 +1203,42 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Retour'**
   String get demandeRetour;
+
+  /// No description provided for @demandesActifs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actifs'**
+  String get demandesActifs;
+
+  /// No description provided for @demandesHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Historique'**
+  String get demandesHistorique;
+
+  /// No description provided for @demandesVideEmpruntsActifs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun emprunt en cours. Trouvez un objet et envoyez une demande.'**
+  String get demandesVideEmpruntsActifs;
+
+  /// No description provided for @demandesVideEmpruntsHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun emprunt terminé pour le moment.'**
+  String get demandesVideEmpruntsHistorique;
+
+  /// No description provided for @demandesVideRecuesActives.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune demande reçue pour vos objets.'**
+  String get demandesVideRecuesActives;
+
+  /// No description provided for @demandesVideRecuesHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune demande dans l\'historique.'**
+  String get demandesVideRecuesHistorique;
 }
 
 class _AppLocalizationsDelegate

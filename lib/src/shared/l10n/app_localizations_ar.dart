@@ -583,4 +583,24 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get demandeRetour => 'رجوع';
+
+  @override
+  String get demandesActifs => 'النشطة';
+
+  @override
+  String get demandesHistorique => 'السجل';
+
+  @override
+  String get demandesVideEmpruntsActifs =>
+      'لا توجد استعارات جارية. ابحث عن غرض وأرسل طلبًا.';
+
+  @override
+  String get demandesVideEmpruntsHistorique =>
+      'لا توجد استعارات منتهية حتى الآن.';
+
+  @override
+  String get demandesVideRecuesActives => 'لا توجد طلبات مستلمة لأغراضك.';
+
+  @override
+  String get demandesVideRecuesHistorique => 'لا توجد طلبات في السجل.';
 }

@@ -588,4 +588,26 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get demandeRetour => 'Retour';
+
+  @override
+  String get demandesActifs => 'Actifs';
+
+  @override
+  String get demandesHistorique => 'Historique';
+
+  @override
+  String get demandesVideEmpruntsActifs =>
+      'Aucun emprunt en cours. Trouvez un objet et envoyez une demande.';
+
+  @override
+  String get demandesVideEmpruntsHistorique =>
+      'Aucun emprunt terminé pour le moment.';
+
+  @override
+  String get demandesVideRecuesActives =>
+      'Aucune demande reçue pour vos objets.';
+
+  @override
+  String get demandesVideRecuesHistorique =>
+      'Aucune demande dans l\'historique.';
 }

@@ -209,5 +209,11 @@
   "demandeConfirmerRefuser": "Refuser cette demande ?",
   "demandeConfirmerAnnuler": "Annuler cette demande ?",
   "demandeConfirmer": "Confirmer",
-  "demandeRetour": "Retour"
+  "demandeRetour": "Retour",
+  "demandesActifs": "Actifs",
+  "demandesHistorique": "Historique",
+  "demandesVideEmpruntsActifs": "Aucun emprunt en cours. Trouvez un objet et envoyez une demande.",
+  "demandesVideEmpruntsHistorique": "Aucun emprunt terminé pour le moment.",
+  "demandesVideRecuesActives": "Aucune demande reçue pour vos objets.",
+  "demandesVideRecuesHistorique": "Aucune demande dans l'historique."
 }

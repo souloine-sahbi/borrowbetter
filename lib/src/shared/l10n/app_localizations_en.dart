@@ -587,4 +587,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get demandeRetour => 'Back';
+
+  @override
+  String get demandesActifs => 'Active';
+
+  @override
+  String get demandesHistorique => 'History';
+
+  @override
+  String get demandesVideEmpruntsActifs =>
+      'No active borrowings. Find an item and send a request.';
+
+  @override
+  String get demandesVideEmpruntsHistorique => 'No completed borrowings yet.';
+
+  @override
+  String get demandesVideRecuesActives =>
+      'No requests received for your items.';
+
+  @override
+  String get demandesVideRecuesHistorique => 'No requests in the history.';
 }
