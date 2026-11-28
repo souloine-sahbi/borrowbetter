@@ -175,4 +175,13 @@
   "profilMesObjets": "أغراضي",
   "erreurDatesInvalides": "التواريخ المختارة غير صالحة.",
   "erreurConflitDisponibilite": "هذه التواريخ محجوزة مسبقًا لهذا الغرض."
+  ,"demandeTitre": "طلب استعارة"
+  ,"demandePeriode": "فترة الاستعارة"
+  ,"demandePeriodeChoisir": "اختر التواريخ"
+  ,"demandePeriodeObligatoire": "اختر تاريخ البداية وتاريخ الإرجاع"
+  ,"demandePeriodeResume": "من {debut} إلى {fin}"
+  ,"demandeNbJours": "{n, plural, =1{يوم واحد} other{{n} أيام}}"
+  ,"demandeMessage": "رسالة إلى المالك (اختياري)"
+  ,"demandeEnvoyer": "إرسال الطلب"
+  ,"demandeEnvoyee": "تم إرسال الطلب"
 }

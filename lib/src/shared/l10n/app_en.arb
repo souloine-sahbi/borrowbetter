@@ -175,4 +175,13 @@
   "profilMesObjets": "My items",
   "erreurDatesInvalides": "The selected dates are not valid.",
   "erreurConflitDisponibilite": "These dates are already booked for this item."
+  ,"demandeTitre": "Borrow request"
+  ,"demandePeriode": "Borrowing period"
+  ,"demandePeriodeChoisir": "Choose dates"
+  ,"demandePeriodeObligatoire": "Choose the start and return dates"
+  ,"demandePeriodeResume": "From {debut} to {fin}"
+  ,"demandeNbJours": "{n, plural, =1{1 day} other{{n} days}}"
+  ,"demandeMessage": "Message to the owner (optional)"
+  ,"demandeEnvoyer": "Send request"
+  ,"demandeEnvoyee": "Request sent"
 }

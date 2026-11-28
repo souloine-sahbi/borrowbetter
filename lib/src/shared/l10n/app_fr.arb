@@ -185,4 +185,15 @@
   "profilMesObjets": "Mes objets",
   "erreurDatesInvalides": "Les dates choisies ne sont pas valides.",
   "erreurConflitDisponibilite": "Ces dates sont déjà prises pour cet objet."
+  ,"demandeTitre": "Demande d'emprunt"
+  ,"demandePeriode": "Période d'emprunt"
+  ,"demandePeriodeChoisir": "Choisir les dates"
+  ,"demandePeriodeObligatoire": "Choisissez les dates de début et de retour"
+  ,"demandePeriodeResume": "Du {debut} au {fin}"
+  ,"@demandePeriodeResume": {"placeholders": {"debut": {"type": "String"}, "fin": {"type": "String"}}}
+  ,"demandeNbJours": "{n, plural, =1{1 jour} other{{n} jours}}"
+  ,"@demandeNbJours": {"placeholders": {"n": {"type": "int"}}}
+  ,"demandeMessage": "Message au propriétaire (facultatif)"
+  ,"demandeEnvoyer": "Envoyer la demande"
+  ,"demandeEnvoyee": "Demande envoyée"
 }

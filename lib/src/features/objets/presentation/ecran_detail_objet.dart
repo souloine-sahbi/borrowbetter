@@ -227,12 +227,8 @@ class _PageObjet extends ConsumerWidget {
                       const SizedBox(height: Espacements.l),
                       BoutonPrincipal(
                         libelle: textes.objetDemander,
-                        onPressed: () => ScaffoldMessenger.of(context)
-                            .showSnackBar(
-                              SnackBar(
-                                content: Text(textes.objetDemanderBientot),
-                              ),
-                            ),
+                        onPressed: () =>
+                            context.push(Chemins.nouvelleDemande(objet.id)),
                       ),
                       TextButton.icon(
                         onPressed: () async {

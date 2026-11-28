@@ -14,10 +14,12 @@ abstract final class Chemins {
   /// Modèles de route : l'identifiant fait partie de l'adresse.
   static const objet = '/objet/:id';
   static const modifierObjet = '/objet/:id/modifier';
+  static const demanderObjet = '/objet/:id/demander';
 
   /// Adresses concrètes.
   static String detailObjet(String id) => '/objet/$id';
   static String editerObjet(String id) => '/objet/$id/modifier';
+  static String nouvelleDemande(String objetId) => '/objet/$objetId/demander';
   static String signalerObjet(String id) => Uri(
     path: signalement,
     queryParameters: {'type': 'objet', 'id': id},

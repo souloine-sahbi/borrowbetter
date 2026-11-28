@@ -1065,6 +1065,60 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Ces dates sont déjà prises pour cet objet.'**
   String get erreurConflitDisponibilite;
+
+  /// No description provided for @demandeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande d\'emprunt'**
+  String get demandeTitre;
+
+  /// No description provided for @demandePeriode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Période d\'emprunt'**
+  String get demandePeriode;
+
+  /// No description provided for @demandePeriodeChoisir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir les dates'**
+  String get demandePeriodeChoisir;
+
+  /// No description provided for @demandePeriodeObligatoire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez les dates de début et de retour'**
+  String get demandePeriodeObligatoire;
+
+  /// No description provided for @demandePeriodeResume.
+  ///
+  /// In fr, this message translates to:
+  /// **'Du {debut} au {fin}'**
+  String demandePeriodeResume(String debut, String fin);
+
+  /// No description provided for @demandeNbJours.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 jour} other{{n} jours}}'**
+  String demandeNbJours(int n);
+
+  /// No description provided for @demandeMessage.
+  ///
+  /// In fr, this message translates to:
+  /// **'Message au propriétaire (facultatif)'**
+  String get demandeMessage;
+
+  /// No description provided for @demandeEnvoyer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer la demande'**
+  String get demandeEnvoyer;
+
+  /// No description provided for @demandeEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande envoyée'**
+  String get demandeEnvoyee;
 }
 
 class _AppLocalizationsDelegate

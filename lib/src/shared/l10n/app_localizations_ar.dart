@@ -504,4 +504,41 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get erreurConflitDisponibilite =>
       'هذه التواريخ محجوزة مسبقًا لهذا الغرض.';
+
+  @override
+  String get demandeTitre => 'طلب استعارة';
+
+  @override
+  String get demandePeriode => 'فترة الاستعارة';
+
+  @override
+  String get demandePeriodeChoisir => 'اختر التواريخ';
+
+  @override
+  String get demandePeriodeObligatoire => 'اختر تاريخ البداية وتاريخ الإرجاع';
+
+  @override
+  String demandePeriodeResume(String debut, String fin) {
+    return 'من $debut إلى $fin';
+  }
+
+  @override
+  String demandeNbJours(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n أيام',
+      one: 'يوم واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get demandeMessage => 'رسالة إلى المالك (اختياري)';
+
+  @override
+  String get demandeEnvoyer => 'إرسال الطلب';
+
+  @override
+  String get demandeEnvoyee => 'تم إرسال الطلب';
 }

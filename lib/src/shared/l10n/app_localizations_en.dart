@@ -508,4 +508,41 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get erreurConflitDisponibilite =>
       'These dates are already booked for this item.';
+
+  @override
+  String get demandeTitre => 'Borrow request';
+
+  @override
+  String get demandePeriode => 'Borrowing period';
+
+  @override
+  String get demandePeriodeChoisir => 'Choose dates';
+
+  @override
+  String get demandePeriodeObligatoire => 'Choose the start and return dates';
+
+  @override
+  String demandePeriodeResume(String debut, String fin) {
+    return 'From $debut to $fin';
+  }
+
+  @override
+  String demandeNbJours(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get demandeMessage => 'Message to the owner (optional)';
+
+  @override
+  String get demandeEnvoyer => 'Send request';
+
+  @override
+  String get demandeEnvoyee => 'Request sent';
 }
