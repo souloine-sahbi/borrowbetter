@@ -1,4 +1,4 @@
-﻿import 'package:borrowbetter/src/features/demandes/domain/dates_demande.dart';
+import 'package:borrowbetter/src/features/demandes/domain/dates_demande.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -56,21 +56,36 @@ void main() {
 
     test('périodes disjointes', () {
       expect(
-        periodesSeChevauchent(d, f, DateTime(2026, 12, 16), DateTime(2026, 12, 20)),
+        periodesSeChevauchent(
+          d,
+          f,
+          DateTime(2026, 12, 16),
+          DateTime(2026, 12, 20),
+        ),
         isFalse,
       );
     });
 
     test('une journée commune suffit (bornes incluses)', () {
       expect(
-        periodesSeChevauchent(d, f, DateTime(2026, 12, 15), DateTime(2026, 12, 20)),
+        periodesSeChevauchent(
+          d,
+          f,
+          DateTime(2026, 12, 15),
+          DateTime(2026, 12, 20),
+        ),
         isTrue,
       );
     });
 
     test('une période contenue dans une autre', () {
       expect(
-        periodesSeChevauchent(d, f, DateTime(2026, 12, 11), DateTime(2026, 12, 12)),
+        periodesSeChevauchent(
+          d,
+          f,
+          DateTime(2026, 12, 11),
+          DateTime(2026, 12, 12),
+        ),
         isTrue,
       );
     });

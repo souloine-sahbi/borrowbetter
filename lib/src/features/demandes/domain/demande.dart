@@ -22,6 +22,7 @@ abstract class Demande with _$Demande {
     required DateTime createdAt,
     required DateTime updatedAt,
     @Default('') String message,
+
     /// Rempli par le propriétaire à l'acceptation.
     AdressePrivee? adresseRemise,
   }) = _Demande;
