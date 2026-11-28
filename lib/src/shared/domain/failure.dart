@@ -5,6 +5,7 @@ sealed class Failure implements Exception {
 }
 
 class PasDeReseau extends Failure {
+  
   const new();
 }
 
