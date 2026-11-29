@@ -220,12 +220,29 @@
   "notifToutLu": "Tout marquer comme lu",
   "notifVide": "Aucune notification pour le moment.",
   "notifPushVoir": "Voir",
-  "notifMessage": "{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} other{Mise à jour de « {objet} »}}",
+  "notifMessage": "{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} avisRecu{{nom} a laissé un avis sur « {objet} »} other{Mise à jour de « {objet} »}}",
   "@notifMessage": {
     "placeholders": {
       "type": {"type": "String"},
       "nom": {"type": "String"},
       "objet": {"type": "String"}
     }
-  }
+  },
+  "erreurAvisDejaDonne": "Vous avez déjà laissé un avis pour ce prêt.",
+  "avisTitre": "Avis",
+  "avisLaisser": "Laisser un avis",
+  "avisVotreNote": "Votre note",
+  "avisCommentaire": "Commentaire (facultatif)",
+  "avisEnvoyer": "Envoyer l'avis",
+  "avisNoteObligatoire": "Choisissez une note de 1 à 5",
+  "avisMerci": "Merci pour votre avis",
+  "avisDejaDonne": "Vous avez noté ce prêt",
+  "avisEmprunteur": "Avis de l'emprunteur",
+  "avisAucun": "Pas encore d'avis",
+  "avisRecus": "Avis reçus",
+  "avisVide": "Aucun avis pour le moment.",
+  "avisNote": "{note} sur 5",
+  "avisNb": "{n, plural, =0{Aucun avis} =1{1 avis} other{{n} avis}}",
+  "@avisNote": {"placeholders": {"note": {"type": "String"}}},
+  "@avisNb": {"placeholders": {"n": {"type": "int"}}}
 }

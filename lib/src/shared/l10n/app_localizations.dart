@@ -1267,8 +1267,98 @@ abstract class AppLocalizations {
   /// No description provided for @notifMessage.
   ///
   /// In fr, this message translates to:
-  /// **'{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} other{Mise à jour de « {objet} »}}'**
+  /// **'{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} avisRecu{{nom} a laissé un avis sur « {objet} »} other{Mise à jour de « {objet} »}}'**
   String notifMessage(String type, String nom, String objet);
+
+  /// No description provided for @erreurAvisDejaDonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez déjà laissé un avis pour ce prêt.'**
+  String get erreurAvisDejaDonne;
+
+  /// No description provided for @avisTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis'**
+  String get avisTitre;
+
+  /// No description provided for @avisLaisser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Laisser un avis'**
+  String get avisLaisser;
+
+  /// No description provided for @avisVotreNote.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre note'**
+  String get avisVotreNote;
+
+  /// No description provided for @avisCommentaire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commentaire (facultatif)'**
+  String get avisCommentaire;
+
+  /// No description provided for @avisEnvoyer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer l\'avis'**
+  String get avisEnvoyer;
+
+  /// No description provided for @avisNoteObligatoire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez une note de 1 à 5'**
+  String get avisNoteObligatoire;
+
+  /// No description provided for @avisMerci.
+  ///
+  /// In fr, this message translates to:
+  /// **'Merci pour votre avis'**
+  String get avisMerci;
+
+  /// No description provided for @avisDejaDonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez noté ce prêt'**
+  String get avisDejaDonne;
+
+  /// No description provided for @avisEmprunteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis de l\'emprunteur'**
+  String get avisEmprunteur;
+
+  /// No description provided for @avisAucun.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas encore d\'avis'**
+  String get avisAucun;
+
+  /// No description provided for @avisRecus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis reçus'**
+  String get avisRecus;
+
+  /// No description provided for @avisVide.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun avis pour le moment.'**
+  String get avisVide;
+
+  /// No description provided for @avisNote.
+  ///
+  /// In fr, this message translates to:
+  /// **'{note} sur 5'**
+  String avisNote(String note);
+
+  /// No description provided for @avisNb.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{Aucun avis} =1{1 avis} other{{n} avis}}'**
+  String avisNb(int n);
 }
 
 class _AppLocalizationsDelegate

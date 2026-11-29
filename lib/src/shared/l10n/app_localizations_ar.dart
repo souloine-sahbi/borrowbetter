@@ -625,8 +625,65 @@ class AppLocalizationsAr extends AppLocalizations {
       'annulee': '$nom ألغى طلبه لـ«$objet»',
       'enCours': '$nom أكد تسليم «$objet»',
       'terminee': '$nom أكد إرجاع «$objet»',
+      'avisRecu': '$nom ترك تقييمًا لـ«$objet»',
       'other': 'تحديث بخصوص «$objet»',
     });
+    return '$_temp0';
+  }
+
+  @override
+  String get erreurAvisDejaDonne => 'لقد تركت تقييمًا لهذه الاستعارة مسبقًا.';
+
+  @override
+  String get avisTitre => 'التقييمات';
+
+  @override
+  String get avisLaisser => 'اترك تقييمًا';
+
+  @override
+  String get avisVotreNote => 'تقييمك';
+
+  @override
+  String get avisCommentaire => 'تعليق (اختياري)';
+
+  @override
+  String get avisEnvoyer => 'إرسال التقييم';
+
+  @override
+  String get avisNoteObligatoire => 'اختر تقييمًا من 1 إلى 5';
+
+  @override
+  String get avisMerci => 'شكرًا على تقييمك';
+
+  @override
+  String get avisDejaDonne => 'لقد قيّمت هذه الاستعارة';
+
+  @override
+  String get avisEmprunteur => 'تقييم المستعير';
+
+  @override
+  String get avisAucun => 'لا توجد تقييمات بعد';
+
+  @override
+  String get avisRecus => 'التقييمات المستلمة';
+
+  @override
+  String get avisVide => 'لا توجد تقييمات حتى الآن.';
+
+  @override
+  String avisNote(String note) {
+    return '$note من 5';
+  }
+
+  @override
+  String avisNb(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n تقييمات',
+      one: 'تقييم واحد',
+      zero: 'لا توجد تقييمات',
+    );
     return '$_temp0';
   }
 }

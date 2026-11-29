@@ -208,5 +208,20 @@
   "notifToutLu": "Mark all as read",
   "notifVide": "No notifications yet.",
   "notifPushVoir": "View",
-  "notifMessage": "{type, select, nouvelleDemande{{nom} wants to borrow “{objet}”} acceptee{{nom} accepted your request for “{objet}”} refusee{{nom} declined your request for “{objet}”} annulee{{nom} cancelled their request for “{objet}”} enCours{{nom} confirmed the handover of “{objet}”} terminee{{nom} confirmed the return of “{objet}”} other{Update on “{objet}”}}"
+  "notifMessage": "{type, select, nouvelleDemande{{nom} wants to borrow “{objet}”} acceptee{{nom} accepted your request for “{objet}”} refusee{{nom} declined your request for “{objet}”} annulee{{nom} cancelled their request for “{objet}”} enCours{{nom} confirmed the handover of “{objet}”} terminee{{nom} confirmed the return of “{objet}”} avisRecu{{nom} left a review for “{objet}”} other{Update on “{objet}”}}",
+  "erreurAvisDejaDonne": "You have already left a review for this loan.",
+  "avisTitre": "Reviews",
+  "avisLaisser": "Leave a review",
+  "avisVotreNote": "Your rating",
+  "avisCommentaire": "Comment (optional)",
+  "avisEnvoyer": "Send review",
+  "avisNoteObligatoire": "Choose a rating from 1 to 5",
+  "avisMerci": "Thank you for your review",
+  "avisDejaDonne": "You rated this loan",
+  "avisEmprunteur": "Borrower's review",
+  "avisAucun": "No reviews yet",
+  "avisRecus": "Reviews received",
+  "avisVide": "No reviews yet.",
+  "avisNote": "{note} out of 5",
+  "avisNb": "{n, plural, =0{No reviews} =1{1 review} other{{n} reviews}}"
 }

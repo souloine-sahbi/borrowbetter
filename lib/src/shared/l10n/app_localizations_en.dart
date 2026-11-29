@@ -629,8 +629,66 @@ class AppLocalizationsEn extends AppLocalizations {
       'annulee': '$nom cancelled their request for “$objet”',
       'enCours': '$nom confirmed the handover of “$objet”',
       'terminee': '$nom confirmed the return of “$objet”',
+      'avisRecu': '$nom left a review for “$objet”',
       'other': 'Update on “$objet”',
     });
+    return '$_temp0';
+  }
+
+  @override
+  String get erreurAvisDejaDonne =>
+      'You have already left a review for this loan.';
+
+  @override
+  String get avisTitre => 'Reviews';
+
+  @override
+  String get avisLaisser => 'Leave a review';
+
+  @override
+  String get avisVotreNote => 'Your rating';
+
+  @override
+  String get avisCommentaire => 'Comment (optional)';
+
+  @override
+  String get avisEnvoyer => 'Send review';
+
+  @override
+  String get avisNoteObligatoire => 'Choose a rating from 1 to 5';
+
+  @override
+  String get avisMerci => 'Thank you for your review';
+
+  @override
+  String get avisDejaDonne => 'You rated this loan';
+
+  @override
+  String get avisEmprunteur => 'Borrower\'s review';
+
+  @override
+  String get avisAucun => 'No reviews yet';
+
+  @override
+  String get avisRecus => 'Reviews received';
+
+  @override
+  String get avisVide => 'No reviews yet.';
+
+  @override
+  String avisNote(String note) {
+    return '$note out of 5';
+  }
+
+  @override
+  String avisNb(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n reviews',
+      one: '1 review',
+      zero: 'No reviews',
+    );
     return '$_temp0';
   }
 }

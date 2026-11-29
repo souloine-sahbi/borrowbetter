@@ -632,8 +632,66 @@ class AppLocalizationsFr extends AppLocalizations {
       'annulee': '$nom a annulé sa demande pour « $objet »',
       'enCours': '$nom a confirmé la remise de « $objet »',
       'terminee': '$nom a confirmé le retour de « $objet »',
+      'avisRecu': '$nom a laissé un avis sur « $objet »',
       'other': 'Mise à jour de « $objet »',
     });
+    return '$_temp0';
+  }
+
+  @override
+  String get erreurAvisDejaDonne =>
+      'Vous avez déjà laissé un avis pour ce prêt.';
+
+  @override
+  String get avisTitre => 'Avis';
+
+  @override
+  String get avisLaisser => 'Laisser un avis';
+
+  @override
+  String get avisVotreNote => 'Votre note';
+
+  @override
+  String get avisCommentaire => 'Commentaire (facultatif)';
+
+  @override
+  String get avisEnvoyer => 'Envoyer l\'avis';
+
+  @override
+  String get avisNoteObligatoire => 'Choisissez une note de 1 à 5';
+
+  @override
+  String get avisMerci => 'Merci pour votre avis';
+
+  @override
+  String get avisDejaDonne => 'Vous avez noté ce prêt';
+
+  @override
+  String get avisEmprunteur => 'Avis de l\'emprunteur';
+
+  @override
+  String get avisAucun => 'Pas encore d\'avis';
+
+  @override
+  String get avisRecus => 'Avis reçus';
+
+  @override
+  String get avisVide => 'Aucun avis pour le moment.';
+
+  @override
+  String avisNote(String note) {
+    return '$note sur 5';
+  }
+
+  @override
+  String avisNb(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n avis',
+      one: '1 avis',
+      zero: 'Aucun avis',
+    );
     return '$_temp0';
   }
 }

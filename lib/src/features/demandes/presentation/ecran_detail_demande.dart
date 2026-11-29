@@ -1,4 +1,5 @@
 import 'package:borrowbetter/src/features/auth/data/depot_auth.dart';
+import 'package:borrowbetter/src/features/avis/presentation/bloc_avis.dart';
 import 'package:borrowbetter/src/features/demandes/domain/demande.dart';
 import 'package:borrowbetter/src/features/demandes/domain/statut_demande.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/actions_demande.dart';
@@ -225,6 +226,8 @@ class _Contenu extends ConsumerWidget {
                   },
             child: Text(textes.demandeAnnuler),
           ),
+        if (demande.statut == StatutDemande.terminee && role != null)
+          BlocAvis(demande: demande),
       ],
     );
   }

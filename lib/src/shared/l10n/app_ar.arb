@@ -208,5 +208,20 @@
   "notifToutLu": "تحديد الكل كمقروء",
   "notifVide": "لا توجد إشعارات حتى الآن.",
   "notifPushVoir": "عرض",
-  "notifMessage": "{type, select, nouvelleDemande{{nom} يرغب في استعارة «{objet}»} acceptee{{nom} قبل طلبك لـ«{objet}»} refusee{{nom} رفض طلبك لـ«{objet}»} annulee{{nom} ألغى طلبه لـ«{objet}»} enCours{{nom} أكد تسليم «{objet}»} terminee{{nom} أكد إرجاع «{objet}»} other{تحديث بخصوص «{objet}»}}"
+  "notifMessage": "{type, select, nouvelleDemande{{nom} يرغب في استعارة «{objet}»} acceptee{{nom} قبل طلبك لـ«{objet}»} refusee{{nom} رفض طلبك لـ«{objet}»} annulee{{nom} ألغى طلبه لـ«{objet}»} enCours{{nom} أكد تسليم «{objet}»} terminee{{nom} أكد إرجاع «{objet}»} avisRecu{{nom} ترك تقييمًا لـ«{objet}»} other{تحديث بخصوص «{objet}»}}",
+  "erreurAvisDejaDonne": "لقد تركت تقييمًا لهذه الاستعارة مسبقًا.",
+  "avisTitre": "التقييمات",
+  "avisLaisser": "اترك تقييمًا",
+  "avisVotreNote": "تقييمك",
+  "avisCommentaire": "تعليق (اختياري)",
+  "avisEnvoyer": "إرسال التقييم",
+  "avisNoteObligatoire": "اختر تقييمًا من 1 إلى 5",
+  "avisMerci": "شكرًا على تقييمك",
+  "avisDejaDonne": "لقد قيّمت هذه الاستعارة",
+  "avisEmprunteur": "تقييم المستعير",
+  "avisAucun": "لا توجد تقييمات بعد",
+  "avisRecus": "التقييمات المستلمة",
+  "avisVide": "لا توجد تقييمات حتى الآن.",
+  "avisNote": "{note} من 5",
+  "avisNb": "{n, plural, =0{لا توجد تقييمات} =1{تقييم واحد} other{{n} تقييمات}}"
 }
