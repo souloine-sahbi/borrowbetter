@@ -2,6 +2,7 @@ import 'package:borrowbetter/src/features/objets/domain/adresse_privee.dart';
 import 'package:borrowbetter/src/features/objets/domain/depot_objets.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/objets/domain/unite_tarif.dart';
+import 'package:borrowbetter/src/shared/data/avec_delai.dart';
 import 'package:borrowbetter/src/shared/data/traduire_firebase.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
@@ -88,7 +89,7 @@ class DepotObjetsFirestore implements DepotObjets {
           'rue': brouillon.rue,
         });
 
-      await lot.commit();
+      await avecDelai(lot.commit());
       return reference.id;
     } on FirebaseException catch (e, trace) {
       Error.throwWithStackTrace(traduireFirebase(e), trace);
@@ -117,7 +118,7 @@ class DepotObjetsFirestore implements DepotObjets {
           'cite': brouillon.cite,
           'rue': brouillon.rue,
         });
-      await lot.commit();
+      await avecDelai(lot.commit());
     } on FirebaseException catch (e, trace) {
       Error.throwWithStackTrace(traduireFirebase(e), trace);
     }

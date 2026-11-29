@@ -2,6 +2,7 @@ import 'package:borrowbetter/src/features/avis/data/avis_dto.dart';
 import 'package:borrowbetter/src/features/avis/domain/avis.dart';
 import 'package:borrowbetter/src/features/avis/domain/calcul_avis.dart';
 import 'package:borrowbetter/src/features/avis/domain/depot_avis.dart';
+import 'package:borrowbetter/src/shared/data/avec_delai.dart';
 import 'package:borrowbetter/src/shared/data/traduire_firebase.dart';
 import 'package:borrowbetter/src/shared/domain/failure.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -56,20 +57,22 @@ class DepotAvisFirestore implements DepotAvis {
     if (!noteValide(brouillon.note)) throw const NonAutorise();
     try {
       final reference = _collection.doc(idAvis(brouillon.demandeId, auteurId));
-      await _firestore.runTransaction((transaction) async {
-        final existant = await transaction.get(reference);
-        if (existant.exists) throw const AvisDejaDonne();
-        transaction.set(reference, {
-          'demandeId': brouillon.demandeId,
-          'auteurId': auteurId,
-          'auteurNom': brouillon.auteurNom,
-          'destinataireId': brouillon.destinataireId,
-          'objetTitre': brouillon.objetTitre,
-          'note': brouillon.note,
-          'commentaire': brouillon.commentaire.trim(),
-          'creeLe': FieldValue.serverTimestamp(),
-        });
-      });
+      await avecDelai(
+        _firestore.runTransaction((transaction) async {
+          final existant = await transaction.get(reference);
+          if (existant.exists) throw const AvisDejaDonne();
+          transaction.set(reference, {
+            'demandeId': brouillon.demandeId,
+            'auteurId': auteurId,
+            'auteurNom': brouillon.auteurNom,
+            'destinataireId': brouillon.destinataireId,
+            'objetTitre': brouillon.objetTitre,
+            'note': brouillon.note,
+            'commentaire': brouillon.commentaire.trim(),
+            'creeLe': FieldValue.serverTimestamp(),
+          });
+        }),
+      );
     } on FirebaseException catch (erreur, trace) {
       Error.throwWithStackTrace(traduireFirebase(erreur), trace);
     }
