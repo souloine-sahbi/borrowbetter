@@ -686,4 +686,137 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get adminTitre => 'إدارة BorrowBetter';
+
+  @override
+  String get adminConnexionTitre => 'فضاء المدير';
+
+  @override
+  String get adminAccesRefuse => 'تم رفض الوصول';
+
+  @override
+  String get adminAccesRefuseTexte =>
+      'هذا الحساب غير مصرح له باستخدام فضاء المدير.';
+
+  @override
+  String get adminMenuTableau => 'لوحة القيادة';
+
+  @override
+  String get adminMenuUtilisateurs => 'المستخدمون';
+
+  @override
+  String get adminMenuObjets => 'الأغراض';
+
+  @override
+  String get adminMenuDemandes => 'الطلبات';
+
+  @override
+  String get adminMenuSignalements => 'البلاغات';
+
+  @override
+  String get adminMenuRapports => 'الإحصائيات';
+
+  @override
+  String get adminRecherche => 'بحث';
+
+  @override
+  String get adminTous => 'الكل';
+
+  @override
+  String get adminAucunResultat => 'لا توجد نتائج';
+
+  @override
+  String get adminLimite => 'تُعرض فقط أحدث 200 عنصر.';
+
+  @override
+  String get adminColStatut => 'الحالة';
+
+  @override
+  String get adminColDate => 'التاريخ';
+
+  @override
+  String get adminColActions => 'الإجراءات';
+
+  @override
+  String get adminColCible => 'الهدف';
+
+  @override
+  String get adminStatutActif => 'نشط';
+
+  @override
+  String get adminStatutSuspendu => 'معلّق';
+
+  @override
+  String get adminSuspendre => 'تعليق';
+
+  @override
+  String get adminReactiver => 'إعادة التفعيل';
+
+  @override
+  String get adminMasquer => 'إخفاء';
+
+  @override
+  String get adminRetablir => 'استعادة';
+
+  @override
+  String get adminObjetDisponible => 'متاح';
+
+  @override
+  String get adminObjetIndisponible => 'غير متاح';
+
+  @override
+  String get adminObjetModeration => 'قيد المراجعة';
+
+  @override
+  String get adminObjetMasque => 'مخفي';
+
+  @override
+  String get adminSignalementOuvert => 'مفتوح';
+
+  @override
+  String get adminSignalementTraite => 'تمت المعالجة';
+
+  @override
+  String get adminMarquerTraite => 'تحديد كمعالج';
+
+  @override
+  String get adminRouvrir => 'إعادة الفتح';
+
+  @override
+  String get adminCibleObjet => 'غرض';
+
+  @override
+  String get adminCibleUtilisateur => 'مستخدم';
+
+  @override
+  String get adminConfirmerQuestion => 'تأكيد هذا الإجراء؟';
+
+  @override
+  String get adminActionFaite => 'تم تسجيل الإجراء';
+
+  @override
+  String get adminStatUtilisateurs => 'المستخدمون';
+
+  @override
+  String get adminStatObjets => 'الأغراض';
+
+  @override
+  String get adminStatEnAttente => 'الطلبات قيد الانتظار';
+
+  @override
+  String get adminStatTerminees => 'الاستعارات المنتهية';
+
+  @override
+  String get adminStatSignalements => 'البلاغات المفتوحة';
+
+  @override
+  String get adminRapportCategories => 'الأغراض حسب الفئة';
+
+  @override
+  String get adminRapportDemandes => 'الطلبات حسب الحالة';
+
+  @override
+  String get adminActiviteRecente => 'نشاط الطلبات — آخر 6 أشهر';
 }

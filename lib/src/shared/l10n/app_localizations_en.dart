@@ -691,4 +691,137 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get adminTitre => 'BorrowBetter Admin';
+
+  @override
+  String get adminConnexionTitre => 'Administrator area';
+
+  @override
+  String get adminAccesRefuse => 'Access denied';
+
+  @override
+  String get adminAccesRefuseTexte =>
+      'This account is not allowed to use the administrator area.';
+
+  @override
+  String get adminMenuTableau => 'Dashboard';
+
+  @override
+  String get adminMenuUtilisateurs => 'Users';
+
+  @override
+  String get adminMenuObjets => 'Items';
+
+  @override
+  String get adminMenuDemandes => 'Requests';
+
+  @override
+  String get adminMenuSignalements => 'Reports';
+
+  @override
+  String get adminMenuRapports => 'Statistics';
+
+  @override
+  String get adminRecherche => 'Search';
+
+  @override
+  String get adminTous => 'All';
+
+  @override
+  String get adminAucunResultat => 'No results';
+
+  @override
+  String get adminLimite => 'Only the 200 most recent items are shown.';
+
+  @override
+  String get adminColStatut => 'Status';
+
+  @override
+  String get adminColDate => 'Date';
+
+  @override
+  String get adminColActions => 'Actions';
+
+  @override
+  String get adminColCible => 'Target';
+
+  @override
+  String get adminStatutActif => 'Active';
+
+  @override
+  String get adminStatutSuspendu => 'Suspended';
+
+  @override
+  String get adminSuspendre => 'Suspend';
+
+  @override
+  String get adminReactiver => 'Reactivate';
+
+  @override
+  String get adminMasquer => 'Hide';
+
+  @override
+  String get adminRetablir => 'Restore';
+
+  @override
+  String get adminObjetDisponible => 'Available';
+
+  @override
+  String get adminObjetIndisponible => 'Unavailable';
+
+  @override
+  String get adminObjetModeration => 'Under review';
+
+  @override
+  String get adminObjetMasque => 'Hidden';
+
+  @override
+  String get adminSignalementOuvert => 'Open';
+
+  @override
+  String get adminSignalementTraite => 'Handled';
+
+  @override
+  String get adminMarquerTraite => 'Mark as handled';
+
+  @override
+  String get adminRouvrir => 'Reopen';
+
+  @override
+  String get adminCibleObjet => 'Item';
+
+  @override
+  String get adminCibleUtilisateur => 'User';
+
+  @override
+  String get adminConfirmerQuestion => 'Confirm this action?';
+
+  @override
+  String get adminActionFaite => 'Action saved';
+
+  @override
+  String get adminStatUtilisateurs => 'Users';
+
+  @override
+  String get adminStatObjets => 'Items';
+
+  @override
+  String get adminStatEnAttente => 'Pending requests';
+
+  @override
+  String get adminStatTerminees => 'Completed loans';
+
+  @override
+  String get adminStatSignalements => 'Open reports';
+
+  @override
+  String get adminRapportCategories => 'Items by category';
+
+  @override
+  String get adminRapportDemandes => 'Requests by status';
+
+  @override
+  String get adminActiviteRecente => 'Request activity — last 6 months';
 }

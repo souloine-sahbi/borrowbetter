@@ -1359,6 +1359,270 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'{n, plural, =0{Aucun avis} =1{1 avis} other{{n} avis}}'**
   String avisNb(int n);
+
+  /// No description provided for @adminTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'BorrowBetter Administration'**
+  String get adminTitre;
+
+  /// No description provided for @adminConnexionTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Espace administrateur'**
+  String get adminConnexionTitre;
+
+  /// No description provided for @adminAccesRefuse.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accès refusé'**
+  String get adminAccesRefuse;
+
+  /// No description provided for @adminAccesRefuseTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce compte n\'est pas autorisé à utiliser l\'espace administrateur.'**
+  String get adminAccesRefuseTexte;
+
+  /// No description provided for @adminMenuTableau.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tableau de bord'**
+  String get adminMenuTableau;
+
+  /// No description provided for @adminMenuUtilisateurs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateurs'**
+  String get adminMenuUtilisateurs;
+
+  /// No description provided for @adminMenuObjets.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets'**
+  String get adminMenuObjets;
+
+  /// No description provided for @adminMenuDemandes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes'**
+  String get adminMenuDemandes;
+
+  /// No description provided for @adminMenuSignalements.
+  ///
+  /// In fr, this message translates to:
+  /// **'Signalements'**
+  String get adminMenuSignalements;
+
+  /// No description provided for @adminMenuRapports.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rapports'**
+  String get adminMenuRapports;
+
+  /// No description provided for @adminRecherche.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rechercher'**
+  String get adminRecherche;
+
+  /// No description provided for @adminTous.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tous'**
+  String get adminTous;
+
+  /// No description provided for @adminAucunResultat.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun résultat'**
+  String get adminAucunResultat;
+
+  /// No description provided for @adminLimite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Seuls les 200 éléments les plus récents sont affichés.'**
+  String get adminLimite;
+
+  /// No description provided for @adminColStatut.
+  ///
+  /// In fr, this message translates to:
+  /// **'Statut'**
+  String get adminColStatut;
+
+  /// No description provided for @adminColDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Date'**
+  String get adminColDate;
+
+  /// No description provided for @adminColActions.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actions'**
+  String get adminColActions;
+
+  /// No description provided for @adminColCible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cible'**
+  String get adminColCible;
+
+  /// No description provided for @adminStatutActif.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actif'**
+  String get adminStatutActif;
+
+  /// No description provided for @adminStatutSuspendu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suspendu'**
+  String get adminStatutSuspendu;
+
+  /// No description provided for @adminSuspendre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suspendre'**
+  String get adminSuspendre;
+
+  /// No description provided for @adminReactiver.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réactiver'**
+  String get adminReactiver;
+
+  /// No description provided for @adminMasquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Masquer'**
+  String get adminMasquer;
+
+  /// No description provided for @adminRetablir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rétablir'**
+  String get adminRetablir;
+
+  /// No description provided for @adminObjetDisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Disponible'**
+  String get adminObjetDisponible;
+
+  /// No description provided for @adminObjetIndisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Indisponible'**
+  String get adminObjetIndisponible;
+
+  /// No description provided for @adminObjetModeration.
+  ///
+  /// In fr, this message translates to:
+  /// **'En modération'**
+  String get adminObjetModeration;
+
+  /// No description provided for @adminObjetMasque.
+  ///
+  /// In fr, this message translates to:
+  /// **'Masqué'**
+  String get adminObjetMasque;
+
+  /// No description provided for @adminSignalementOuvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvert'**
+  String get adminSignalementOuvert;
+
+  /// No description provided for @adminSignalementTraite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Traité'**
+  String get adminSignalementTraite;
+
+  /// No description provided for @adminMarquerTraite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme traité'**
+  String get adminMarquerTraite;
+
+  /// No description provided for @adminRouvrir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rouvrir'**
+  String get adminRouvrir;
+
+  /// No description provided for @adminCibleObjet.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objet'**
+  String get adminCibleObjet;
+
+  /// No description provided for @adminCibleUtilisateur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateur'**
+  String get adminCibleUtilisateur;
+
+  /// No description provided for @adminConfirmerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer cette action ?'**
+  String get adminConfirmerQuestion;
+
+  /// No description provided for @adminActionFaite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Action enregistrée'**
+  String get adminActionFaite;
+
+  /// No description provided for @adminStatUtilisateurs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateurs'**
+  String get adminStatUtilisateurs;
+
+  /// No description provided for @adminStatObjets.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets'**
+  String get adminStatObjets;
+
+  /// No description provided for @adminStatEnAttente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes en attente'**
+  String get adminStatEnAttente;
+
+  /// No description provided for @adminStatTerminees.
+  ///
+  /// In fr, this message translates to:
+  /// **'Prêts terminés'**
+  String get adminStatTerminees;
+
+  /// No description provided for @adminStatSignalements.
+  ///
+  /// In fr, this message translates to:
+  /// **'Signalements ouverts'**
+  String get adminStatSignalements;
+
+  /// No description provided for @adminRapportCategories.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets par catégorie'**
+  String get adminRapportCategories;
+
+  /// No description provided for @adminRapportDemandes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes par statut'**
+  String get adminRapportDemandes;
+
+  /// No description provided for @adminActiviteRecente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Activité des demandes — 6 derniers mois'**
+  String get adminActiviteRecente;
 }
 
 class _AppLocalizationsDelegate
