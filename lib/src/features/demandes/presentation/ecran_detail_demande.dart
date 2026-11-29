@@ -8,6 +8,7 @@ import 'package:borrowbetter/src/features/demandes/presentation/libelles_demande
 import 'package:borrowbetter/src/routing/chemins.dart';
 import 'package:borrowbetter/src/shared/l10n/app_localizations.dart';
 import 'package:borrowbetter/src/shared/presentation/message_pour.dart';
+import 'package:borrowbetter/src/shared/theme/couleurs_marque.dart';
 import 'package:borrowbetter/src/shared/theme/dimensions.dart';
 import 'package:borrowbetter/src/shared/widgets/badge_statut.dart';
 import 'package:borrowbetter/src/shared/widgets/bouton_principal.dart';
@@ -72,6 +73,7 @@ class _Contenu extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final textes = AppLocalizations.of(context);
     final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
     final langue = Localizations.localeOf(context).languageCode;
     final format = DateFormat.yMMMd(langue);
     final uid = ref.watch(etatAuthProvider).value?.uid;
@@ -107,56 +109,107 @@ class _Contenu extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.all(Espacements.l),
       children: [
-        Row(
-          children: [
-            Expanded(
-              child: Text(
-                demande.objetTitre,
-                style: theme.textTheme.titleLarge?.copyWith(
-                  color: theme.colorScheme.primary,
-                  fontWeight: FontWeight.w700,
+        Container(
+          padding: const EdgeInsets.all(Espacements.l),
+          decoration: BoxDecoration(
+            color: theme.brightness == Brightness.light
+                ? Color.lerp(CouleursMarque.creme, CouleursMarque.peche, 0.3)
+                : scheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(Rayons.l),
+            border: Border.all(
+              color: CouleursMarque.mauve.withValues(alpha: 0.28),
+            ),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      demande.objetTitre,
+                      style: theme.textTheme.titleLarge?.copyWith(
+                        color: theme.brightness == Brightness.light
+                            ? CouleursMarque.prune
+                            : scheme.primary,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: Espacements.s),
+                  BadgeStatut(
+                    statut: badgeDe(demande.statut),
+                    libelle: libelleStatutDemande(textes, demande.statut),
+                  ),
+                ],
+              ),
+              const SizedBox(height: Espacements.s),
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: TextButton.icon(
+                  style: TextButton.styleFrom(
+                    foregroundColor: CouleursMarque.prune,
+                    backgroundColor: CouleursMarque.mauve.withValues(
+                      alpha: theme.brightness == Brightness.light ? 0.12 : 0.2,
+                    ),
+                  ),
+                  onPressed: () =>
+                      context.push(Chemins.detailObjet(demande.objetId)),
+                  icon: const Icon(Icons.open_in_new, size: 18),
+                  label: Text(textes.demandeObjet),
                 ),
               ),
-            ),
-            const SizedBox(width: Espacements.s),
-            BadgeStatut(
-              statut: badgeDe(demande.statut),
-              libelle: libelleStatutDemande(textes, demande.statut),
-            ),
-          ],
+            ],
+          ),
         ),
         const SizedBox(height: Espacements.m),
-        TextButton.icon(
-          onPressed: () => context.push(Chemins.detailObjet(demande.objetId)),
-          icon: const Icon(Icons.open_in_new, size: 18),
-          label: Text(textes.demandeObjet),
-        ),
-        const Divider(),
-        _Ligne(
-          icone: Icons.person_outline,
-          titre: textes.demandeEmprunteur,
-          valeur: demande.emprunteurNom,
-        ),
-        _Ligne(
-          icone: Icons.date_range_outlined,
-          titre: textes.demandeDates,
-          valeur: '$dates ($duree)',
-        ),
-        if (demande.message.isNotEmpty)
-          _Ligne(
-            icone: Icons.chat_bubble_outline,
-            titre: textes.demandeMessage,
-            valeur: demande.message,
+        Container(
+          padding: const EdgeInsets.symmetric(
+            horizontal: Espacements.l,
+            vertical: Espacements.s,
           ),
-        if (adresse != null)
-          _Ligne(
-            icone: Icons.place_outlined,
-            titre: textes.demandeAdresse,
-            valeur: [
-              adresse.cite,
-              adresse.rue,
-            ].where((partie) => partie.isNotEmpty).join(', '),
+          decoration: BoxDecoration(
+            color: theme.brightness == Brightness.light
+                ? scheme.surface
+                : scheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(Rayons.l),
+            border: Border.all(color: scheme.outlineVariant),
           ),
+          child: Column(
+            children: [
+              _Ligne(
+                icone: Icons.person_outline,
+                titre: textes.demandeEmprunteur,
+                valeur: demande.emprunteurNom,
+              ),
+              Divider(color: CouleursMarque.mauve.withValues(alpha: 0.18)),
+              _Ligne(
+                icone: Icons.date_range_outlined,
+                titre: textes.demandeDates,
+                valeur: '$dates ($duree)',
+              ),
+              if (demande.message.isNotEmpty) ...[
+                Divider(color: CouleursMarque.mauve.withValues(alpha: 0.18)),
+                _Ligne(
+                  icone: Icons.chat_bubble_outline,
+                  titre: textes.demandeMessage,
+                  valeur: demande.message,
+                ),
+              ],
+              if (adresse != null) ...[
+                Divider(color: CouleursMarque.mauve.withValues(alpha: 0.18)),
+                _Ligne(
+                  icone: Icons.place_outlined,
+                  titre: textes.demandeAdresse,
+                  valeur: [
+                    adresse.cite,
+                    adresse.rue,
+                  ].where((partie) => partie.isNotEmpty).join(', '),
+                ),
+              ],
+            ],
+          ),
+        ),
         const SizedBox(height: Espacements.l),
         if (permis(StatutDemande.acceptee)) ...[
           BoutonPrincipal(
@@ -243,13 +296,29 @@ class _Ligne extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final couleur = theme.colorScheme.onSurfaceVariant;
+    final scheme = theme.colorScheme;
+    final accent = switch (icone) {
+      Icons.person_outline => CouleursMarque.prune,
+      Icons.date_range_outlined => CouleursMarque.mauve,
+      Icons.chat_bubble_outline => CouleursMarque.corail,
+      Icons.place_outlined => CouleursMarque.prune,
+      _ => scheme.primary,
+    };
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: Espacements.s),
+      padding: const EdgeInsets.symmetric(vertical: Espacements.m),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Icon(icone, size: 20, color: couleur),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: accent.withValues(alpha: 0.13),
+              borderRadius: BorderRadius.circular(Rayons.m),
+            ),
+            child: SizedBox.square(
+              dimension: 40,
+              child: Icon(icone, size: 20, color: accent),
+            ),
+          ),
           const SizedBox(width: Espacements.m),
           Expanded(
             child: Column(
@@ -257,9 +326,19 @@ class _Ligne extends StatelessWidget {
               children: [
                 Text(
                   titre,
-                  style: theme.textTheme.bodySmall?.copyWith(color: couleur),
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: theme.brightness == Brightness.light
+                        ? CouleursMarque.prune
+                        : scheme.primary,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
-                Text(valeur, style: theme.textTheme.bodyLarge),
+                Text(
+                  valeur,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: scheme.onSurface,
+                  ),
+                ),
               ],
             ),
           ),

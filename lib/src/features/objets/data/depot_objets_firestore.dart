@@ -49,6 +49,22 @@ class DepotObjetsFirestore implements DepotObjets {
   }
 
   @override
+  Stream<List<Objet>> surveillerProprietaire(String proprietaireId) => _objets
+      .where('proprietaireId', isEqualTo: proprietaireId)
+      .snapshots()
+      .map((instantane) {
+        return [
+          for (final doc in instantane.docs) _versObjet(doc.id, doc.data()),
+        ]..sort((a, b) => b.creeLe.compareTo(a.creeLe));
+      })
+      .handleError((Object erreur, StackTrace trace) {
+        if (erreur is FirebaseException) {
+          Error.throwWithStackTrace(traduireFirebase(erreur), trace);
+        }
+        Error.throwWithStackTrace(erreur, trace);
+      });
+
+  @override
   Future<Objet?> parId(String id) async {
     try {
       final doc = await _objets.doc(id).get();

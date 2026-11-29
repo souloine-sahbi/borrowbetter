@@ -19,6 +19,10 @@ class _DepotFactice implements DepotObjets {
   }) => const Stream.empty();
 
   @override
+  Stream<List<Objet>> surveillerProprietaire(String proprietaireId) =>
+      const Stream.empty();
+
+  @override
   Future<Objet?> parId(String id) async => _objet;
 
   @override

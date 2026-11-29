@@ -9,6 +9,7 @@ import 'package:borrowbetter/src/features/demandes/presentation/ecran_detail_dem
 import 'package:borrowbetter/src/features/notifications/presentation/ecran_notifications.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_detail_objet.dart';
+import 'package:borrowbetter/src/features/objets/presentation/ecran_mes_objets.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_modifier_objet.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_nouvel_objet.dart';
 import 'package:borrowbetter/src/features/parametres/presentation/ecran_parametres.dart';
@@ -158,6 +159,17 @@ final routeurProvider = Provider<GoRouter>((ref) {
               GoRoute(
                 path: Chemins.demandes,
                 builder: (context, state) => const EcranDemandes(),
+                routes: [
+                  GoRoute(
+                    path: 'emprunts',
+                    builder: (context, state) => const EcranDemandes(),
+                  ),
+                  GoRoute(
+                    path: 'recues',
+                    builder: (context, state) =>
+                        const EcranDemandes(ongletInitial: 1),
+                  ),
+                ],
               ),
             ],
           ),
@@ -166,6 +178,12 @@ final routeurProvider = Provider<GoRouter>((ref) {
               GoRoute(
                 path: Chemins.profil,
                 builder: (context, state) => const EcranProfil(),
+                routes: [
+                  GoRoute(
+                    path: 'objets',
+                    builder: (context, state) => const EcranMesObjets(),
+                  ),
+                ],
               ),
             ],
           ),

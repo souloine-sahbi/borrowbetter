@@ -1,3 +1,4 @@
+import 'package:borrowbetter/src/shared/theme/couleurs_marque.dart';
 import 'package:borrowbetter/src/shared/theme/dimensions.dart';
 import 'package:flutter/material.dart';
 
@@ -23,13 +24,13 @@ class BadgeStatut extends StatelessWidget {
     final scheme = theme.colorScheme;
     final (fond, texte, icone) = switch (statut) {
       StatutBadge.enAttente => (
-        scheme.secondaryContainer,
-        scheme.onSecondaryContainer,
+        CouleursMarque.peche,
+        CouleursMarque.texte,
         Icons.schedule,
       ),
       StatutBadge.acceptee => (
-        scheme.primary,
-        scheme.onPrimary,
+        CouleursMarque.prune,
+        Colors.white,
         Icons.check_circle_outline,
       ),
       StatutBadge.refusee => (
@@ -43,13 +44,13 @@ class BadgeStatut extends StatelessWidget {
         Icons.block,
       ),
       StatutBadge.enCours => (
-        scheme.tertiaryContainer,
-        scheme.onTertiaryContainer,
+        CouleursMarque.mauve,
+        Colors.white,
         Icons.autorenew,
       ),
       StatutBadge.rendue => (
-        scheme.surface,
-        scheme.onSurface,
+        CouleursMarque.mauve.withValues(alpha: 0.18),
+        CouleursMarque.prune,
         Icons.inventory_2_outlined,
       ),
     };

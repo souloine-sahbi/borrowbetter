@@ -91,13 +91,19 @@ class _ContenuProfil extends ConsumerWidget {
           leading: const Icon(Icons.swap_horiz),
           title: Text(textes.profilMesEmprunts),
           trailing: const Icon(Icons.chevron_right),
-          onTap: () => context.go(Chemins.demandes),
+          onTap: () => context.go(Chemins.mesEmprunts),
         ),
         ListTile(
           leading: const Icon(Icons.inventory_2_outlined),
           title: Text(textes.profilMesObjets),
           trailing: const Icon(Icons.chevron_right),
-          onTap: () => context.go(Chemins.demandes),
+          onTap: () => context.go(Chemins.mesObjets),
+        ),
+        ListTile(
+          leading: const Icon(Icons.move_to_inbox_outlined),
+          title: Text(textes.demandesRecues),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () => context.go(Chemins.demandesRecues),
         ),
         ListTile(
           leading: const Icon(Icons.settings_outlined),

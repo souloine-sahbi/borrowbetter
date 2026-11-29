@@ -269,5 +269,7 @@
   "adminRapportDemandes": "الطلبات حسب الحالة",
   "adminActiviteRecente": "نشاط الطلبات — آخر 6 أشهر",
   "suspenduTitre": "الحساب معلّق",
-  "suspenduTexte": "تم تعليق حسابك من قبل مدير."
+  "suspenduTexte": "تم تعليق حسابك من قبل مدير.",
+  "demandesRecues": "الطلبات الواردة",
+  "mesObjetsVides": "لم تنشر أي أغراض بعد."
 }
