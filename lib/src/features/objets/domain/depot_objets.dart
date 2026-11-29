@@ -12,6 +12,9 @@ abstract interface class DepotObjets {
     String? villeId,
   });
 
+  /// Tous les objets publiés par ce propriétaire, quel que soit leur statut.
+  Stream<List<Objet>> surveillerProprietaire(String proprietaireId);
+
   Future<Objet?> parId(String id);
 
   Future<String> publier(

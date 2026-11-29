@@ -2,9 +2,12 @@ abstract final class Chemins {
   static const accueil = '/';
   static const recherche = '/recherche';
   static const demandes = '/demandes';
+  static const mesEmprunts = '/demandes/emprunts';
+  static const demandesRecues = '/demandes/recues';
   static const notifications = '/notifications';
   static const avis = '/avis/:uid';
   static const profil = '/profil';
+  static const mesObjets = '/profil/objets';
   static const modifierProfil = '/profil/modifier';
   static const parametres = '/parametres';
   static const connexion = '/connexion';

@@ -1,3 +1,4 @@
+import 'package:borrowbetter/src/features/auth/data/depot_auth.dart';
 import 'package:borrowbetter/src/features/objets/data/depot_objets_firestore.dart';
 import 'package:borrowbetter/src/features/objets/data/depot_photos_cloudinary.dart';
 import 'package:borrowbetter/src/features/objets/domain/depot_objets.dart';
@@ -20,6 +21,12 @@ final depotPhotosProvider = Provider<DepotPhotos>(
 final objetsDisponiblesProvider = StreamProvider<List<Objet>>(
   (ref) => ref.watch(depotObjetsProvider).surveillerDisponibles(),
 );
+
+final mesObjetsProvider = StreamProvider<List<Objet>>((ref) {
+  final compte = ref.watch(etatAuthProvider).value;
+  if (compte == null) return const Stream<List<Objet>>.empty();
+  return ref.watch(depotObjetsProvider).surveillerProprietaire(compte.uid);
+});
 
 /// Un objet par identifiant. Libéré dès que plus aucun écran ne l'observe.
 ///

@@ -269,5 +269,7 @@
   "adminRapportDemandes": "Requests by status",
   "adminActiviteRecente": "Request activity — last 6 months",
   "suspenduTitre": "Account suspended",
-  "suspenduTexte": "Your account has been suspended by an administrator."
+  "suspenduTexte": "Your account has been suspended by an administrator.",
+  "demandesRecues": "Requests received",
+  "mesObjetsVides": "No items published yet."
 }

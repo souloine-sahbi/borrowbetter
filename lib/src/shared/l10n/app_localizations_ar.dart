@@ -825,4 +825,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get suspenduTexte => 'تم تعليق حسابك من قبل مدير.';
+
+  @override
+  String get demandesRecues => 'الطلبات الواردة';
+
+  @override
+  String get mesObjetsVides => 'لم تنشر أي أغراض بعد.';
 }

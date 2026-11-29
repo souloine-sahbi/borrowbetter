@@ -290,5 +290,7 @@
   "adminRapportDemandes": "Demandes par statut",
   "adminActiviteRecente": "Activité des demandes — 6 derniers mois",
   "suspenduTitre": "Compte suspendu",
-  "suspenduTexte": "Votre compte a été suspendu par un administrateur."
+  "suspenduTexte": "Votre compte a été suspendu par un administrateur.",
+  "demandesRecues": "Demandes reçues",
+  "mesObjetsVides": "Aucun objet publié pour le moment."
 }

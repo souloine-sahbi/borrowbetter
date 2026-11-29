@@ -1635,6 +1635,18 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Votre compte a été suspendu par un administrateur.'**
   String get suspenduTexte;
+
+  /// No description provided for @demandesRecues.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes reçues'**
+  String get demandesRecues;
+
+  /// No description provided for @mesObjetsVides.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun objet publié pour le moment.'**
+  String get mesObjetsVides;
 }
 
 class _AppLocalizationsDelegate
