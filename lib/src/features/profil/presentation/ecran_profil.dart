@@ -1,4 +1,5 @@
 import 'package:borrowbetter/src/features/auth/data/depot_auth.dart';
+import 'package:borrowbetter/src/features/avis/presentation/resume_note.dart';
 import 'package:borrowbetter/src/features/profil/domain/utilisateur.dart';
 import 'package:borrowbetter/src/features/profil/presentation/avatar_utilisateur.dart';
 import 'package:borrowbetter/src/features/profil/presentation/providers/utilisateur_providers.dart';
@@ -72,6 +73,7 @@ class _ContenuProfil extends ConsumerWidget {
             color: theme.colorScheme.onSurfaceVariant,
           ),
         ),
+        ResumeNote(uid: utilisateur.uid),
         const SizedBox(height: Espacements.l),
         FilledButton.icon(
           onPressed: () => context.push(Chemins.modifierProfil),

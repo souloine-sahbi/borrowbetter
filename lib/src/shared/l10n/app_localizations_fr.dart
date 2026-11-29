@@ -501,4 +501,331 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get profilMesObjets => 'Mes objets';
+
+  @override
+  String get erreurDatesInvalides => 'Les dates choisies ne sont pas valides.';
+
+  @override
+  String get erreurConflitDisponibilite =>
+      'Ces dates sont déjà prises pour cet objet.';
+
+  @override
+  String get demandeTitre => 'Demande d\'emprunt';
+
+  @override
+  String get demandePeriode => 'Période d\'emprunt';
+
+  @override
+  String get demandePeriodeChoisir => 'Choisir les dates';
+
+  @override
+  String get demandePeriodeObligatoire =>
+      'Choisissez les dates de début et de retour';
+
+  @override
+  String demandePeriodeResume(String debut, String fin) {
+    return 'Du $debut au $fin';
+  }
+
+  @override
+  String demandeNbJours(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n jours',
+      one: '1 jour',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get demandeMessage => 'Message au propriétaire (facultatif)';
+
+  @override
+  String get demandeEnvoyer => 'Envoyer la demande';
+
+  @override
+  String get demandeEnvoyee => 'Demande envoyée';
+
+  @override
+  String get detailDemandeTitre => 'Détails de la demande';
+
+  @override
+  String get demandeObjet => 'Objet';
+
+  @override
+  String get demandeEmprunteur => 'Emprunteur';
+
+  @override
+  String get demandeDates => 'Dates';
+
+  @override
+  String get demandeAdresse => 'Adresse de remise';
+
+  @override
+  String get demandeAccepter => 'Accepter';
+
+  @override
+  String get demandeRefuser => 'Refuser';
+
+  @override
+  String get demandeAnnuler => 'Annuler la demande';
+
+  @override
+  String get demandeMarquerRemis => 'Marquer comme remis';
+
+  @override
+  String get demandeMarquerRendu => 'Marquer comme rendu';
+
+  @override
+  String get demandeConfirmerRefuser => 'Refuser cette demande ?';
+
+  @override
+  String get demandeConfirmerAnnuler => 'Annuler cette demande ?';
+
+  @override
+  String get demandeConfirmer => 'Confirmer';
+
+  @override
+  String get demandeRetour => 'Retour';
+
+  @override
+  String get demandesActifs => 'Actifs';
+
+  @override
+  String get demandesHistorique => 'Historique';
+
+  @override
+  String get demandesVideEmpruntsActifs =>
+      'Aucun emprunt en cours. Trouvez un objet et envoyez une demande.';
+
+  @override
+  String get demandesVideEmpruntsHistorique =>
+      'Aucun emprunt terminé pour le moment.';
+
+  @override
+  String get demandesVideRecuesActives =>
+      'Aucune demande reçue pour vos objets.';
+
+  @override
+  String get demandesVideRecuesHistorique =>
+      'Aucune demande dans l\'historique.';
+
+  @override
+  String get notifTitre => 'Notifications';
+
+  @override
+  String get notifToutLu => 'Tout marquer comme lu';
+
+  @override
+  String get notifVide => 'Aucune notification pour le moment.';
+
+  @override
+  String get notifPushVoir => 'Voir';
+
+  @override
+  String notifMessage(String type, String nom, String objet) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'nouvelleDemande': '$nom souhaite emprunter « $objet »',
+      'acceptee': '$nom a accepté votre demande pour « $objet »',
+      'refusee': '$nom a refusé votre demande pour « $objet »',
+      'annulee': '$nom a annulé sa demande pour « $objet »',
+      'enCours': '$nom a confirmé la remise de « $objet »',
+      'terminee': '$nom a confirmé le retour de « $objet »',
+      'avisRecu': '$nom a laissé un avis sur « $objet »',
+      'other': 'Mise à jour de « $objet »',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get erreurAvisDejaDonne =>
+      'Vous avez déjà laissé un avis pour ce prêt.';
+
+  @override
+  String get avisTitre => 'Avis';
+
+  @override
+  String get avisLaisser => 'Laisser un avis';
+
+  @override
+  String get avisVotreNote => 'Votre note';
+
+  @override
+  String get avisCommentaire => 'Commentaire (facultatif)';
+
+  @override
+  String get avisEnvoyer => 'Envoyer l\'avis';
+
+  @override
+  String get avisNoteObligatoire => 'Choisissez une note de 1 à 5';
+
+  @override
+  String get avisMerci => 'Merci pour votre avis';
+
+  @override
+  String get avisDejaDonne => 'Vous avez noté ce prêt';
+
+  @override
+  String get avisEmprunteur => 'Avis de l\'emprunteur';
+
+  @override
+  String get avisAucun => 'Pas encore d\'avis';
+
+  @override
+  String get avisRecus => 'Avis reçus';
+
+  @override
+  String get avisVide => 'Aucun avis pour le moment.';
+
+  @override
+  String avisNote(String note) {
+    return '$note sur 5';
+  }
+
+  @override
+  String avisNb(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n avis',
+      one: '1 avis',
+      zero: 'Aucun avis',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get adminTitre => 'BorrowBetter Administration';
+
+  @override
+  String get adminConnexionTitre => 'Espace administrateur';
+
+  @override
+  String get adminAccesRefuse => 'Accès refusé';
+
+  @override
+  String get adminAccesRefuseTexte =>
+      'Ce compte n\'est pas autorisé à utiliser l\'espace administrateur.';
+
+  @override
+  String get adminMenuTableau => 'Tableau de bord';
+
+  @override
+  String get adminMenuUtilisateurs => 'Utilisateurs';
+
+  @override
+  String get adminMenuObjets => 'Objets';
+
+  @override
+  String get adminMenuDemandes => 'Demandes';
+
+  @override
+  String get adminMenuSignalements => 'Signalements';
+
+  @override
+  String get adminMenuRapports => 'Rapports';
+
+  @override
+  String get adminRecherche => 'Rechercher';
+
+  @override
+  String get adminTous => 'Tous';
+
+  @override
+  String get adminAucunResultat => 'Aucun résultat';
+
+  @override
+  String get adminLimite =>
+      'Seuls les 200 éléments les plus récents sont affichés.';
+
+  @override
+  String get adminColStatut => 'Statut';
+
+  @override
+  String get adminColDate => 'Date';
+
+  @override
+  String get adminColActions => 'Actions';
+
+  @override
+  String get adminColCible => 'Cible';
+
+  @override
+  String get adminStatutActif => 'Actif';
+
+  @override
+  String get adminStatutSuspendu => 'Suspendu';
+
+  @override
+  String get adminSuspendre => 'Suspendre';
+
+  @override
+  String get adminReactiver => 'Réactiver';
+
+  @override
+  String get adminMasquer => 'Masquer';
+
+  @override
+  String get adminRetablir => 'Rétablir';
+
+  @override
+  String get adminObjetDisponible => 'Disponible';
+
+  @override
+  String get adminObjetIndisponible => 'Indisponible';
+
+  @override
+  String get adminObjetModeration => 'En modération';
+
+  @override
+  String get adminObjetMasque => 'Masqué';
+
+  @override
+  String get adminSignalementOuvert => 'Ouvert';
+
+  @override
+  String get adminSignalementTraite => 'Traité';
+
+  @override
+  String get adminMarquerTraite => 'Marquer comme traité';
+
+  @override
+  String get adminRouvrir => 'Rouvrir';
+
+  @override
+  String get adminCibleObjet => 'Objet';
+
+  @override
+  String get adminCibleUtilisateur => 'Utilisateur';
+
+  @override
+  String get adminConfirmerQuestion => 'Confirmer cette action ?';
+
+  @override
+  String get adminActionFaite => 'Action enregistrée';
+
+  @override
+  String get adminStatUtilisateurs => 'Utilisateurs';
+
+  @override
+  String get adminStatObjets => 'Objets';
+
+  @override
+  String get adminStatEnAttente => 'Demandes en attente';
+
+  @override
+  String get adminStatTerminees => 'Prêts terminés';
+
+  @override
+  String get adminStatSignalements => 'Signalements ouverts';
+
+  @override
+  String get adminRapportCategories => 'Objets par catégorie';
+
+  @override
+  String get adminRapportDemandes => 'Demandes par statut';
+
+  @override
+  String get adminActiviteRecente => 'Activité des demandes — 6 derniers mois';
 }

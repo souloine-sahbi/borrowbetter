@@ -1053,6 +1053,576 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Mes objets'**
   String get profilMesObjets;
+
+  /// No description provided for @erreurDatesInvalides.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les dates choisies ne sont pas valides.'**
+  String get erreurDatesInvalides;
+
+  /// No description provided for @erreurConflitDisponibilite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ces dates sont déjà prises pour cet objet.'**
+  String get erreurConflitDisponibilite;
+
+  /// No description provided for @demandeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande d\'emprunt'**
+  String get demandeTitre;
+
+  /// No description provided for @demandePeriode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Période d\'emprunt'**
+  String get demandePeriode;
+
+  /// No description provided for @demandePeriodeChoisir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir les dates'**
+  String get demandePeriodeChoisir;
+
+  /// No description provided for @demandePeriodeObligatoire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez les dates de début et de retour'**
+  String get demandePeriodeObligatoire;
+
+  /// No description provided for @demandePeriodeResume.
+  ///
+  /// In fr, this message translates to:
+  /// **'Du {debut} au {fin}'**
+  String demandePeriodeResume(String debut, String fin);
+
+  /// No description provided for @demandeNbJours.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =1{1 jour} other{{n} jours}}'**
+  String demandeNbJours(int n);
+
+  /// No description provided for @demandeMessage.
+  ///
+  /// In fr, this message translates to:
+  /// **'Message au propriétaire (facultatif)'**
+  String get demandeMessage;
+
+  /// No description provided for @demandeEnvoyer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer la demande'**
+  String get demandeEnvoyer;
+
+  /// No description provided for @demandeEnvoyee.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demande envoyée'**
+  String get demandeEnvoyee;
+
+  /// No description provided for @detailDemandeTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Détails de la demande'**
+  String get detailDemandeTitre;
+
+  /// No description provided for @demandeObjet.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objet'**
+  String get demandeObjet;
+
+  /// No description provided for @demandeEmprunteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Emprunteur'**
+  String get demandeEmprunteur;
+
+  /// No description provided for @demandeDates.
+  ///
+  /// In fr, this message translates to:
+  /// **'Dates'**
+  String get demandeDates;
+
+  /// No description provided for @demandeAdresse.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse de remise'**
+  String get demandeAdresse;
+
+  /// No description provided for @demandeAccepter.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accepter'**
+  String get demandeAccepter;
+
+  /// No description provided for @demandeRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser'**
+  String get demandeRefuser;
+
+  /// No description provided for @demandeAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler la demande'**
+  String get demandeAnnuler;
+
+  /// No description provided for @demandeMarquerRemis.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme remis'**
+  String get demandeMarquerRemis;
+
+  /// No description provided for @demandeMarquerRendu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme rendu'**
+  String get demandeMarquerRendu;
+
+  /// No description provided for @demandeConfirmerRefuser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Refuser cette demande ?'**
+  String get demandeConfirmerRefuser;
+
+  /// No description provided for @demandeConfirmerAnnuler.
+  ///
+  /// In fr, this message translates to:
+  /// **'Annuler cette demande ?'**
+  String get demandeConfirmerAnnuler;
+
+  /// No description provided for @demandeConfirmer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer'**
+  String get demandeConfirmer;
+
+  /// No description provided for @demandeRetour.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retour'**
+  String get demandeRetour;
+
+  /// No description provided for @demandesActifs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actifs'**
+  String get demandesActifs;
+
+  /// No description provided for @demandesHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Historique'**
+  String get demandesHistorique;
+
+  /// No description provided for @demandesVideEmpruntsActifs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun emprunt en cours. Trouvez un objet et envoyez une demande.'**
+  String get demandesVideEmpruntsActifs;
+
+  /// No description provided for @demandesVideEmpruntsHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun emprunt terminé pour le moment.'**
+  String get demandesVideEmpruntsHistorique;
+
+  /// No description provided for @demandesVideRecuesActives.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune demande reçue pour vos objets.'**
+  String get demandesVideRecuesActives;
+
+  /// No description provided for @demandesVideRecuesHistorique.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune demande dans l\'historique.'**
+  String get demandesVideRecuesHistorique;
+
+  /// No description provided for @notifTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Notifications'**
+  String get notifTitre;
+
+  /// No description provided for @notifToutLu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tout marquer comme lu'**
+  String get notifToutLu;
+
+  /// No description provided for @notifVide.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune notification pour le moment.'**
+  String get notifVide;
+
+  /// No description provided for @notifPushVoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir'**
+  String get notifPushVoir;
+
+  /// No description provided for @notifMessage.
+  ///
+  /// In fr, this message translates to:
+  /// **'{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} avisRecu{{nom} a laissé un avis sur « {objet} »} other{Mise à jour de « {objet} »}}'**
+  String notifMessage(String type, String nom, String objet);
+
+  /// No description provided for @erreurAvisDejaDonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez déjà laissé un avis pour ce prêt.'**
+  String get erreurAvisDejaDonne;
+
+  /// No description provided for @avisTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis'**
+  String get avisTitre;
+
+  /// No description provided for @avisLaisser.
+  ///
+  /// In fr, this message translates to:
+  /// **'Laisser un avis'**
+  String get avisLaisser;
+
+  /// No description provided for @avisVotreNote.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre note'**
+  String get avisVotreNote;
+
+  /// No description provided for @avisCommentaire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commentaire (facultatif)'**
+  String get avisCommentaire;
+
+  /// No description provided for @avisEnvoyer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Envoyer l\'avis'**
+  String get avisEnvoyer;
+
+  /// No description provided for @avisNoteObligatoire.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez une note de 1 à 5'**
+  String get avisNoteObligatoire;
+
+  /// No description provided for @avisMerci.
+  ///
+  /// In fr, this message translates to:
+  /// **'Merci pour votre avis'**
+  String get avisMerci;
+
+  /// No description provided for @avisDejaDonne.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez noté ce prêt'**
+  String get avisDejaDonne;
+
+  /// No description provided for @avisEmprunteur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis de l\'emprunteur'**
+  String get avisEmprunteur;
+
+  /// No description provided for @avisAucun.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas encore d\'avis'**
+  String get avisAucun;
+
+  /// No description provided for @avisRecus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Avis reçus'**
+  String get avisRecus;
+
+  /// No description provided for @avisVide.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun avis pour le moment.'**
+  String get avisVide;
+
+  /// No description provided for @avisNote.
+  ///
+  /// In fr, this message translates to:
+  /// **'{note} sur 5'**
+  String avisNote(String note);
+
+  /// No description provided for @avisNb.
+  ///
+  /// In fr, this message translates to:
+  /// **'{n, plural, =0{Aucun avis} =1{1 avis} other{{n} avis}}'**
+  String avisNb(int n);
+
+  /// No description provided for @adminTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'BorrowBetter Administration'**
+  String get adminTitre;
+
+  /// No description provided for @adminConnexionTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Espace administrateur'**
+  String get adminConnexionTitre;
+
+  /// No description provided for @adminAccesRefuse.
+  ///
+  /// In fr, this message translates to:
+  /// **'Accès refusé'**
+  String get adminAccesRefuse;
+
+  /// No description provided for @adminAccesRefuseTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce compte n\'est pas autorisé à utiliser l\'espace administrateur.'**
+  String get adminAccesRefuseTexte;
+
+  /// No description provided for @adminMenuTableau.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tableau de bord'**
+  String get adminMenuTableau;
+
+  /// No description provided for @adminMenuUtilisateurs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateurs'**
+  String get adminMenuUtilisateurs;
+
+  /// No description provided for @adminMenuObjets.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets'**
+  String get adminMenuObjets;
+
+  /// No description provided for @adminMenuDemandes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes'**
+  String get adminMenuDemandes;
+
+  /// No description provided for @adminMenuSignalements.
+  ///
+  /// In fr, this message translates to:
+  /// **'Signalements'**
+  String get adminMenuSignalements;
+
+  /// No description provided for @adminMenuRapports.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rapports'**
+  String get adminMenuRapports;
+
+  /// No description provided for @adminRecherche.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rechercher'**
+  String get adminRecherche;
+
+  /// No description provided for @adminTous.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tous'**
+  String get adminTous;
+
+  /// No description provided for @adminAucunResultat.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun résultat'**
+  String get adminAucunResultat;
+
+  /// No description provided for @adminLimite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Seuls les 200 éléments les plus récents sont affichés.'**
+  String get adminLimite;
+
+  /// No description provided for @adminColStatut.
+  ///
+  /// In fr, this message translates to:
+  /// **'Statut'**
+  String get adminColStatut;
+
+  /// No description provided for @adminColDate.
+  ///
+  /// In fr, this message translates to:
+  /// **'Date'**
+  String get adminColDate;
+
+  /// No description provided for @adminColActions.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actions'**
+  String get adminColActions;
+
+  /// No description provided for @adminColCible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cible'**
+  String get adminColCible;
+
+  /// No description provided for @adminStatutActif.
+  ///
+  /// In fr, this message translates to:
+  /// **'Actif'**
+  String get adminStatutActif;
+
+  /// No description provided for @adminStatutSuspendu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suspendu'**
+  String get adminStatutSuspendu;
+
+  /// No description provided for @adminSuspendre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Suspendre'**
+  String get adminSuspendre;
+
+  /// No description provided for @adminReactiver.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réactiver'**
+  String get adminReactiver;
+
+  /// No description provided for @adminMasquer.
+  ///
+  /// In fr, this message translates to:
+  /// **'Masquer'**
+  String get adminMasquer;
+
+  /// No description provided for @adminRetablir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rétablir'**
+  String get adminRetablir;
+
+  /// No description provided for @adminObjetDisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Disponible'**
+  String get adminObjetDisponible;
+
+  /// No description provided for @adminObjetIndisponible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Indisponible'**
+  String get adminObjetIndisponible;
+
+  /// No description provided for @adminObjetModeration.
+  ///
+  /// In fr, this message translates to:
+  /// **'En modération'**
+  String get adminObjetModeration;
+
+  /// No description provided for @adminObjetMasque.
+  ///
+  /// In fr, this message translates to:
+  /// **'Masqué'**
+  String get adminObjetMasque;
+
+  /// No description provided for @adminSignalementOuvert.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvert'**
+  String get adminSignalementOuvert;
+
+  /// No description provided for @adminSignalementTraite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Traité'**
+  String get adminSignalementTraite;
+
+  /// No description provided for @adminMarquerTraite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Marquer comme traité'**
+  String get adminMarquerTraite;
+
+  /// No description provided for @adminRouvrir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rouvrir'**
+  String get adminRouvrir;
+
+  /// No description provided for @adminCibleObjet.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objet'**
+  String get adminCibleObjet;
+
+  /// No description provided for @adminCibleUtilisateur.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateur'**
+  String get adminCibleUtilisateur;
+
+  /// No description provided for @adminConfirmerQuestion.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer cette action ?'**
+  String get adminConfirmerQuestion;
+
+  /// No description provided for @adminActionFaite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Action enregistrée'**
+  String get adminActionFaite;
+
+  /// No description provided for @adminStatUtilisateurs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Utilisateurs'**
+  String get adminStatUtilisateurs;
+
+  /// No description provided for @adminStatObjets.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets'**
+  String get adminStatObjets;
+
+  /// No description provided for @adminStatEnAttente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes en attente'**
+  String get adminStatEnAttente;
+
+  /// No description provided for @adminStatTerminees.
+  ///
+  /// In fr, this message translates to:
+  /// **'Prêts terminés'**
+  String get adminStatTerminees;
+
+  /// No description provided for @adminStatSignalements.
+  ///
+  /// In fr, this message translates to:
+  /// **'Signalements ouverts'**
+  String get adminStatSignalements;
+
+  /// No description provided for @adminRapportCategories.
+  ///
+  /// In fr, this message translates to:
+  /// **'Objets par catégorie'**
+  String get adminRapportCategories;
+
+  /// No description provided for @adminRapportDemandes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Demandes par statut'**
+  String get adminRapportDemandes;
+
+  /// No description provided for @adminActiviteRecente.
+  ///
+  /// In fr, this message translates to:
+  /// **'Activité des demandes — 6 derniers mois'**
+  String get adminActiviteRecente;
 }
 
 class _AppLocalizationsDelegate

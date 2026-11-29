@@ -16,7 +16,7 @@ Provider du profil connecté : `utilisateurCourantProvider`. Session : `etatAuth
 | # | Tâche | Écrans | Fini quand |
 |---|---|---|---|
 | 1 | Modèle `Demande`, statuts, machine d'états (code en section 4) | aucun | tests unitaires verts |
-| 2 | `DepotDemandes` (interface, DTO, Firestore), anti-chevauchement dans une transaction | aucun | tests du DTO verts |
+| 2 | `DepotDemandes` (interface, DTO, Firestore), conflit de dates vérifié à l'acceptation par le propriétaire, hors transaction (limite connue) | aucun | tests du DTO verts |
 | 3 | Écran **Demande d'emprunt** (dates, message) et bouton « Demander à emprunter » du détail (actuellement « bientôt », masqué pour le propriétaire) | 8 | demande créée dans `borrowRequests` |
 | 4 | **Détails d'une demande** : accepter, refuser, annuler, remis, rendu ; à l'acceptation, copier l'adresse dans `adresseRemise` | complémentaire | transitions autorisées uniquement |
 | 5 | **Mes emprunts** et **Mes objets prêtés** : `TabBar` Actifs / Historique, remplacent la page « bientôt » de l'onglet Demandes | 9, 10 | quatre états (chargement, erreur, vide, données) |
@@ -104,8 +104,8 @@ void main() {
 }
 ```
 
-Document Firestore `borrowRequests` : `objetId`, `proprietaireId`, `emprunteurId`, `dateDebut`, `dateRetourPrevue`, `message`, `statut` (nom de l'enum), `createdAt`, `updatedAt`, `adresseRemise` (rempli à l'acceptation, `{cite, rue}`).
-Anti-chevauchement : dans une transaction, lire les demandes `acceptee` ou `enCours` du même `objetId` et refuser si `[dateDebut, dateRetourPrevue]` croise l'une d'elles.
+Document Firestore `borrowRequests` : `objetId`, `objetTitre`, `proprietaireId`, `emprunteurId`, `emprunteurNom`, `dateDebut`, `dateRetourPrevue`, `message`, `statut` (nom de l'enum), `createdAt`, `updatedAt`, `adresseRemise` (rempli à l'acceptation, `{cite, rue}`).
+Conflit de dates vérifié à l'acceptation par le propriétaire, hors transaction (limite connue) : les demandes `acceptee` ou `enCours` du même objet sont comparées et l'acceptation est refusée si `[dateDebut, dateRetourPrevue]` croise l'une d'elles.
 
 ## 5. Notifications
 

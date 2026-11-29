@@ -497,4 +497,326 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get profilMesObjets => 'أغراضي';
+
+  @override
+  String get erreurDatesInvalides => 'التواريخ المختارة غير صالحة.';
+
+  @override
+  String get erreurConflitDisponibilite =>
+      'هذه التواريخ محجوزة مسبقًا لهذا الغرض.';
+
+  @override
+  String get demandeTitre => 'طلب استعارة';
+
+  @override
+  String get demandePeriode => 'فترة الاستعارة';
+
+  @override
+  String get demandePeriodeChoisir => 'اختر التواريخ';
+
+  @override
+  String get demandePeriodeObligatoire => 'اختر تاريخ البداية وتاريخ الإرجاع';
+
+  @override
+  String demandePeriodeResume(String debut, String fin) {
+    return 'من $debut إلى $fin';
+  }
+
+  @override
+  String demandeNbJours(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n أيام',
+      one: 'يوم واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get demandeMessage => 'رسالة إلى المالك (اختياري)';
+
+  @override
+  String get demandeEnvoyer => 'إرسال الطلب';
+
+  @override
+  String get demandeEnvoyee => 'تم إرسال الطلب';
+
+  @override
+  String get detailDemandeTitre => 'تفاصيل الطلب';
+
+  @override
+  String get demandeObjet => 'الغرض';
+
+  @override
+  String get demandeEmprunteur => 'المستعير';
+
+  @override
+  String get demandeDates => 'التواريخ';
+
+  @override
+  String get demandeAdresse => 'عنوان التسليم';
+
+  @override
+  String get demandeAccepter => 'قبول';
+
+  @override
+  String get demandeRefuser => 'رفض';
+
+  @override
+  String get demandeAnnuler => 'إلغاء الطلب';
+
+  @override
+  String get demandeMarquerRemis => 'تأكيد التسليم';
+
+  @override
+  String get demandeMarquerRendu => 'تأكيد الإرجاع';
+
+  @override
+  String get demandeConfirmerRefuser => 'رفض هذا الطلب؟';
+
+  @override
+  String get demandeConfirmerAnnuler => 'إلغاء هذا الطلب؟';
+
+  @override
+  String get demandeConfirmer => 'تأكيد';
+
+  @override
+  String get demandeRetour => 'رجوع';
+
+  @override
+  String get demandesActifs => 'النشطة';
+
+  @override
+  String get demandesHistorique => 'السجل';
+
+  @override
+  String get demandesVideEmpruntsActifs =>
+      'لا توجد استعارات جارية. ابحث عن غرض وأرسل طلبًا.';
+
+  @override
+  String get demandesVideEmpruntsHistorique =>
+      'لا توجد استعارات منتهية حتى الآن.';
+
+  @override
+  String get demandesVideRecuesActives => 'لا توجد طلبات مستلمة لأغراضك.';
+
+  @override
+  String get demandesVideRecuesHistorique => 'لا توجد طلبات في السجل.';
+
+  @override
+  String get notifTitre => 'الإشعارات';
+
+  @override
+  String get notifToutLu => 'تحديد الكل كمقروء';
+
+  @override
+  String get notifVide => 'لا توجد إشعارات حتى الآن.';
+
+  @override
+  String get notifPushVoir => 'عرض';
+
+  @override
+  String notifMessage(String type, String nom, String objet) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'nouvelleDemande': '$nom يرغب في استعارة «$objet»',
+      'acceptee': '$nom قبل طلبك لـ«$objet»',
+      'refusee': '$nom رفض طلبك لـ«$objet»',
+      'annulee': '$nom ألغى طلبه لـ«$objet»',
+      'enCours': '$nom أكد تسليم «$objet»',
+      'terminee': '$nom أكد إرجاع «$objet»',
+      'avisRecu': '$nom ترك تقييمًا لـ«$objet»',
+      'other': 'تحديث بخصوص «$objet»',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get erreurAvisDejaDonne => 'لقد تركت تقييمًا لهذه الاستعارة مسبقًا.';
+
+  @override
+  String get avisTitre => 'التقييمات';
+
+  @override
+  String get avisLaisser => 'اترك تقييمًا';
+
+  @override
+  String get avisVotreNote => 'تقييمك';
+
+  @override
+  String get avisCommentaire => 'تعليق (اختياري)';
+
+  @override
+  String get avisEnvoyer => 'إرسال التقييم';
+
+  @override
+  String get avisNoteObligatoire => 'اختر تقييمًا من 1 إلى 5';
+
+  @override
+  String get avisMerci => 'شكرًا على تقييمك';
+
+  @override
+  String get avisDejaDonne => 'لقد قيّمت هذه الاستعارة';
+
+  @override
+  String get avisEmprunteur => 'تقييم المستعير';
+
+  @override
+  String get avisAucun => 'لا توجد تقييمات بعد';
+
+  @override
+  String get avisRecus => 'التقييمات المستلمة';
+
+  @override
+  String get avisVide => 'لا توجد تقييمات حتى الآن.';
+
+  @override
+  String avisNote(String note) {
+    return '$note من 5';
+  }
+
+  @override
+  String avisNb(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n تقييمات',
+      one: 'تقييم واحد',
+      zero: 'لا توجد تقييمات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get adminTitre => 'إدارة BorrowBetter';
+
+  @override
+  String get adminConnexionTitre => 'فضاء المدير';
+
+  @override
+  String get adminAccesRefuse => 'تم رفض الوصول';
+
+  @override
+  String get adminAccesRefuseTexte =>
+      'هذا الحساب غير مصرح له باستخدام فضاء المدير.';
+
+  @override
+  String get adminMenuTableau => 'لوحة القيادة';
+
+  @override
+  String get adminMenuUtilisateurs => 'المستخدمون';
+
+  @override
+  String get adminMenuObjets => 'الأغراض';
+
+  @override
+  String get adminMenuDemandes => 'الطلبات';
+
+  @override
+  String get adminMenuSignalements => 'البلاغات';
+
+  @override
+  String get adminMenuRapports => 'الإحصائيات';
+
+  @override
+  String get adminRecherche => 'بحث';
+
+  @override
+  String get adminTous => 'الكل';
+
+  @override
+  String get adminAucunResultat => 'لا توجد نتائج';
+
+  @override
+  String get adminLimite => 'تُعرض فقط أحدث 200 عنصر.';
+
+  @override
+  String get adminColStatut => 'الحالة';
+
+  @override
+  String get adminColDate => 'التاريخ';
+
+  @override
+  String get adminColActions => 'الإجراءات';
+
+  @override
+  String get adminColCible => 'الهدف';
+
+  @override
+  String get adminStatutActif => 'نشط';
+
+  @override
+  String get adminStatutSuspendu => 'معلّق';
+
+  @override
+  String get adminSuspendre => 'تعليق';
+
+  @override
+  String get adminReactiver => 'إعادة التفعيل';
+
+  @override
+  String get adminMasquer => 'إخفاء';
+
+  @override
+  String get adminRetablir => 'استعادة';
+
+  @override
+  String get adminObjetDisponible => 'متاح';
+
+  @override
+  String get adminObjetIndisponible => 'غير متاح';
+
+  @override
+  String get adminObjetModeration => 'قيد المراجعة';
+
+  @override
+  String get adminObjetMasque => 'مخفي';
+
+  @override
+  String get adminSignalementOuvert => 'مفتوح';
+
+  @override
+  String get adminSignalementTraite => 'تمت المعالجة';
+
+  @override
+  String get adminMarquerTraite => 'تحديد كمعالج';
+
+  @override
+  String get adminRouvrir => 'إعادة الفتح';
+
+  @override
+  String get adminCibleObjet => 'غرض';
+
+  @override
+  String get adminCibleUtilisateur => 'مستخدم';
+
+  @override
+  String get adminConfirmerQuestion => 'تأكيد هذا الإجراء؟';
+
+  @override
+  String get adminActionFaite => 'تم تسجيل الإجراء';
+
+  @override
+  String get adminStatUtilisateurs => 'المستخدمون';
+
+  @override
+  String get adminStatObjets => 'الأغراض';
+
+  @override
+  String get adminStatEnAttente => 'الطلبات قيد الانتظار';
+
+  @override
+  String get adminStatTerminees => 'الاستعارات المنتهية';
+
+  @override
+  String get adminStatSignalements => 'البلاغات المفتوحة';
+
+  @override
+  String get adminRapportCategories => 'الأغراض حسب الفئة';
+
+  @override
+  String get adminRapportDemandes => 'الطلبات حسب الحالة';
+
+  @override
+  String get adminActiviteRecente => 'نشاط الطلبات — آخر 6 أشهر';
 }

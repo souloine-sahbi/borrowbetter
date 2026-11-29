@@ -73,7 +73,7 @@ service cloud.firestore {
     }
 
     match /borrowRequests/{demandeId} {
-      allow read: if connecte() && (partie(resource.data) || estAdmin());
+      allow read: if connecte() && (estAdmin() || partie(resource.data));
       allow create: if connecte()
         && request.resource.data.emprunteurId == request.auth.uid
         && request.resource.data.proprietaireId != request.auth.uid
@@ -115,7 +115,8 @@ service cloud.firestore {
         && request.resource.data.note >= 1 && request.resource.data.note <= 5
         && get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId))
              .data.statut == 'terminee'
-        && partie(get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data);
+        && request.auth.uid == get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data.emprunteurId
+        && request.resource.data.destinataireId == get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data.proprietaireId;
     }
 
     match /reports/{reportId} {

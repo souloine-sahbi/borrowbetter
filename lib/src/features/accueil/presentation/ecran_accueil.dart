@@ -1,3 +1,4 @@
+import 'package:borrowbetter/src/features/notifications/presentation/bouton_notifications.dart';
 import 'package:borrowbetter/src/features/objets/presentation/grille_categories.dart';
 import 'package:borrowbetter/src/features/objets/presentation/rangee_objets.dart';
 import 'package:borrowbetter/src/features/profil/presentation/providers/utilisateur_providers.dart';
@@ -52,6 +53,7 @@ class EcranAccueil extends ConsumerWidget {
                           ),
                         ),
                         const BoutonMenu(),
+                        const BoutonNotifications(),
                       ],
                     ),
                     const SizedBox(height: Espacements.m),
