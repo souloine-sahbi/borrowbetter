@@ -1,6 +1,7 @@
 import 'package:borrowbetter/src/features/demandes/domain/filtre_demandes.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/demandes_providers.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/liste_demandes.dart';
+import 'package:borrowbetter/src/features/notifications/presentation/bouton_notifications.dart';
 import 'package:borrowbetter/src/routing/bouton_menu.dart';
 import 'package:borrowbetter/src/shared/l10n/app_localizations.dart';
 import 'package:borrowbetter/src/shared/theme/dimensions.dart';
@@ -26,6 +27,7 @@ class _EtatEcranDemandes extends State<EcranDemandes> {
         appBar: AppBar(
           title: Text(textes.barreDemandes),
           leading: const BoutonMenu(),
+          actions: const [BoutonNotifications()],
           bottom: TabBar(
             tabs: [
               Tab(text: textes.profilMesEmprunts),

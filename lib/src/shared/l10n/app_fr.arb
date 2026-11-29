@@ -215,5 +215,17 @@
   "demandesVideEmpruntsActifs": "Aucun emprunt en cours. Trouvez un objet et envoyez une demande.",
   "demandesVideEmpruntsHistorique": "Aucun emprunt terminé pour le moment.",
   "demandesVideRecuesActives": "Aucune demande reçue pour vos objets.",
-  "demandesVideRecuesHistorique": "Aucune demande dans l'historique."
+  "demandesVideRecuesHistorique": "Aucune demande dans l'historique.",
+  "notifTitre": "Notifications",
+  "notifToutLu": "Tout marquer comme lu",
+  "notifVide": "Aucune notification pour le moment.",
+  "notifPushVoir": "Voir",
+  "notifMessage": "{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} other{Mise à jour de « {objet} »}}",
+  "@notifMessage": {
+    "placeholders": {
+      "type": {"type": "String"},
+      "nom": {"type": "String"},
+      "objet": {"type": "String"}
+    }
+  }
 }

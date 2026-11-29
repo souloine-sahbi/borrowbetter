@@ -1239,6 +1239,36 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Aucune demande dans l\'historique.'**
   String get demandesVideRecuesHistorique;
+
+  /// No description provided for @notifTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Notifications'**
+  String get notifTitre;
+
+  /// No description provided for @notifToutLu.
+  ///
+  /// In fr, this message translates to:
+  /// **'Tout marquer comme lu'**
+  String get notifToutLu;
+
+  /// No description provided for @notifVide.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune notification pour le moment.'**
+  String get notifVide;
+
+  /// No description provided for @notifPushVoir.
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir'**
+  String get notifPushVoir;
+
+  /// No description provided for @notifMessage.
+  ///
+  /// In fr, this message translates to:
+  /// **'{type, select, nouvelleDemande{{nom} souhaite emprunter « {objet} »} acceptee{{nom} a accepté votre demande pour « {objet} »} refusee{{nom} a refusé votre demande pour « {objet} »} annulee{{nom} a annulé sa demande pour « {objet} »} enCours{{nom} a confirmé la remise de « {objet} »} terminee{{nom} a confirmé le retour de « {objet} »} other{Mise à jour de « {objet} »}}'**
+  String notifMessage(String type, String nom, String objet);
 }
 
 class _AppLocalizationsDelegate

@@ -610,4 +610,30 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get demandesVideRecuesHistorique =>
       'Aucune demande dans l\'historique.';
+
+  @override
+  String get notifTitre => 'Notifications';
+
+  @override
+  String get notifToutLu => 'Tout marquer comme lu';
+
+  @override
+  String get notifVide => 'Aucune notification pour le moment.';
+
+  @override
+  String get notifPushVoir => 'Voir';
+
+  @override
+  String notifMessage(String type, String nom, String objet) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'nouvelleDemande': '$nom souhaite emprunter « $objet »',
+      'acceptee': '$nom a accepté votre demande pour « $objet »',
+      'refusee': '$nom a refusé votre demande pour « $objet »',
+      'annulee': '$nom a annulé sa demande pour « $objet »',
+      'enCours': '$nom a confirmé la remise de « $objet »',
+      'terminee': '$nom a confirmé le retour de « $objet »',
+      'other': 'Mise à jour de « $objet »',
+    });
+    return '$_temp0';
+  }
 }

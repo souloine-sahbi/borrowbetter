@@ -1,6 +1,8 @@
 import 'package:borrowbetter/src/features/auth/data/depot_auth.dart';
 import 'package:borrowbetter/src/features/demandes/domain/demande.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/demandes_providers.dart';
+import 'package:borrowbetter/src/features/notifications/domain/notification_pour.dart';
+import 'package:borrowbetter/src/features/notifications/presentation/notifications_providers.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/profil/presentation/providers/utilisateur_providers.dart';
 import 'package:borrowbetter/src/shared/domain/failure.dart';
@@ -26,20 +28,31 @@ class CreationDemande extends AsyncNotifier<void> {
           ref.read(utilisateurCourantProvider).value?.nom ??
           compte.displayName ??
           '';
-      await ref
+      final brouillon = BrouillonDemande(
+        objetId: objet.id,
+        objetTitre: objet.titre,
+        proprietaireId: objet.proprietaireId,
+        emprunteurNom: nom,
+        dateDebut: periode.start,
+        dateRetourPrevue: periode.end,
+        message: message,
+      );
+      final demandeId = await ref
           .read(depotDemandesProvider)
-          .creer(
-            BrouillonDemande(
-              objetId: objet.id,
-              objetTitre: objet.titre,
-              proprietaireId: objet.proprietaireId,
-              emprunteurNom: nom,
-              dateDebut: periode.start,
-              dateRetourPrevue: periode.end,
-              message: message,
-            ),
-            emprunteurId: compte.uid,
-          );
+          .creer(brouillon, emprunteurId: compte.uid);
+      try {
+        await ref
+            .read(depotNotificationsProvider)
+            .creer(
+              notificationNouvelleDemande(
+                demande: brouillon,
+                demandeId: demandeId,
+              ),
+              auteurId: compte.uid,
+            );
+      } on Failure {
+        // L'enregistrement de la demande reste réussi sans notification.
+      }
     });
   }
 }

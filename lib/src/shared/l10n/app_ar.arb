@@ -203,5 +203,10 @@
   "demandesVideEmpruntsActifs": "لا توجد استعارات جارية. ابحث عن غرض وأرسل طلبًا.",
   "demandesVideEmpruntsHistorique": "لا توجد استعارات منتهية حتى الآن.",
   "demandesVideRecuesActives": "لا توجد طلبات مستلمة لأغراضك.",
-  "demandesVideRecuesHistorique": "لا توجد طلبات في السجل."
+  "demandesVideRecuesHistorique": "لا توجد طلبات في السجل.",
+  "notifTitre": "الإشعارات",
+  "notifToutLu": "تحديد الكل كمقروء",
+  "notifVide": "لا توجد إشعارات حتى الآن.",
+  "notifPushVoir": "عرض",
+  "notifMessage": "{type, select, nouvelleDemande{{nom} يرغب في استعارة «{objet}»} acceptee{{nom} قبل طلبك لـ«{objet}»} refusee{{nom} رفض طلبك لـ«{objet}»} annulee{{nom} ألغى طلبه لـ«{objet}»} enCours{{nom} أكد تسليم «{objet}»} terminee{{nom} أكد إرجاع «{objet}»} other{تحديث بخصوص «{objet}»}}"
 }

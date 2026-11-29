@@ -603,4 +603,30 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get demandesVideRecuesHistorique => 'لا توجد طلبات في السجل.';
+
+  @override
+  String get notifTitre => 'الإشعارات';
+
+  @override
+  String get notifToutLu => 'تحديد الكل كمقروء';
+
+  @override
+  String get notifVide => 'لا توجد إشعارات حتى الآن.';
+
+  @override
+  String get notifPushVoir => 'عرض';
+
+  @override
+  String notifMessage(String type, String nom, String objet) {
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'nouvelleDemande': '$nom يرغب في استعارة «$objet»',
+      'acceptee': '$nom قبل طلبك لـ«$objet»',
+      'refusee': '$nom رفض طلبك لـ«$objet»',
+      'annulee': '$nom ألغى طلبه لـ«$objet»',
+      'enCours': '$nom أكد تسليم «$objet»',
+      'terminee': '$nom أكد إرجاع «$objet»',
+      'other': 'تحديث بخصوص «$objet»',
+    });
+    return '$_temp0';
+  }
 }
