@@ -99,6 +99,7 @@ IconData _icone(TypeNotification type) => switch (type) {
   TypeNotification.annulee => Icons.block,
   TypeNotification.enCours => Icons.swap_horiz,
   TypeNotification.terminee => Icons.inventory_2_outlined,
+  TypeNotification.avisRecu => Icons.star_outline,
 };
 
 class _Tuile extends StatelessWidget {

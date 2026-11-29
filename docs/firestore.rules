@@ -115,7 +115,8 @@ service cloud.firestore {
         && request.resource.data.note >= 1 && request.resource.data.note <= 5
         && get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId))
              .data.statut == 'terminee'
-        && partie(get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data);
+        && request.auth.uid == get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data.emprunteurId
+        && request.resource.data.destinataireId == get(/databases/$(database)/documents/borrowRequests/$(request.resource.data.demandeId)).data.proprietaireId;
     }
 
     match /reports/{reportId} {
