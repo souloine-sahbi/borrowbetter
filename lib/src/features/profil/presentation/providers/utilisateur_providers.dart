@@ -37,3 +37,10 @@ final utilisateurCourantProvider = StreamProvider<Utilisateur?>((ref) async* {
   );
   yield* depot.observer(compte.uid);
 });
+
+/// Vrai lorsque l'administrateur a suspendu le compte connecté.
+final compteSuspenduProvider = Provider<bool>(
+  (ref) =>
+      ref.watch(utilisateurCourantProvider).value?.statut ==
+      StatutCompte.suspendu,
+);

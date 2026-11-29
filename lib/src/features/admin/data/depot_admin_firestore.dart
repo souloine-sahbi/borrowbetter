@@ -5,6 +5,7 @@ import 'package:borrowbetter/src/features/admin/domain/statistiques_admin.dart';
 import 'package:borrowbetter/src/features/demandes/domain/statut_demande.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/profil/domain/utilisateur.dart';
+import 'package:borrowbetter/src/shared/data/avec_delai.dart';
 import 'package:borrowbetter/src/shared/data/traduire_firebase.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
@@ -148,7 +149,7 @@ class DepotAdminFirestore implements DepotAdmin {
           'cibleId': reference.id,
           'creeLe': FieldValue.serverTimestamp(),
         });
-      await lot.commit();
+      await avecDelai(lot.commit());
     } on FirebaseException catch (e, trace) {
       Error.throwWithStackTrace(traduireFirebase(e), trace);
     }

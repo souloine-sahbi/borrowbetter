@@ -14,6 +14,8 @@ import 'package:borrowbetter/src/features/objets/presentation/ecran_nouvel_objet
 import 'package:borrowbetter/src/features/parametres/presentation/ecran_parametres.dart';
 import 'package:borrowbetter/src/features/profil/presentation/ecran_modifier_profil.dart';
 import 'package:borrowbetter/src/features/profil/presentation/ecran_profil.dart';
+import 'package:borrowbetter/src/features/profil/presentation/ecran_suspendu.dart';
+import 'package:borrowbetter/src/features/profil/presentation/providers/utilisateur_providers.dart';
 import 'package:borrowbetter/src/features/recherche/presentation/ecran_recherche.dart';
 import 'package:borrowbetter/src/features/signalement/domain/signalement.dart';
 import 'package:borrowbetter/src/features/signalement/presentation/ecran_signalement.dart';
@@ -28,7 +30,8 @@ final routeurProvider = Provider<GoRouter>((ref) {
   final rafraichir = ValueNotifier<int>(0);
   ref
     ..onDispose(rafraichir.dispose)
-    ..listen(etatAuthProvider, (_, _) => rafraichir.value++);
+    ..listen(etatAuthProvider, (_, _) => rafraichir.value++)
+    ..listen(compteSuspenduProvider, (_, _) => rafraichir.value++);
 
   return GoRouter(
     initialLocation: Chemins.splash,
@@ -42,6 +45,13 @@ final routeurProvider = Provider<GoRouter>((ref) {
           lieu == Chemins.connexion || lieu == Chemins.inscription;
       if (!connecte && !surEcranAuth) return Chemins.connexion;
       if (connecte && surEcranAuth) return Chemins.accueil;
+      final suspendu = ref.read(compteSuspenduProvider);
+      if (connecte && suspendu && lieu != Chemins.suspendu) {
+        return Chemins.suspendu;
+      }
+      if (connecte && !suspendu && lieu == Chemins.suspendu) {
+        return Chemins.accueil;
+      }
       return null;
     },
     routes: [
@@ -56,6 +66,10 @@ final routeurProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: Chemins.inscription,
         builder: (context, state) => const EcranInscription(),
+      ),
+      GoRoute(
+        path: Chemins.suspendu,
+        builder: (context, state) => const EcranSuspendu(),
       ),
       GoRoute(
         path: Chemins.nouvelObjet,

@@ -44,9 +44,19 @@ Ajouter une fonctionnalité : copier la structure de `features/objets/` (modèle
 - Ne jamais lier de compte de facturation au projet Firebase (plan Spark gratuit).
 - Les règles Firestore sont dans la console ET dans `docs/firestore.rules` : les mettre à jour aux deux endroits.
 
+## Espace administrateur (web)
+
+- Lancer : `flutter run -d chrome -t lib/main_admin.dart`.
+- Construire : `flutter build web -t lib/main_admin.dart --release`.
+- Accès : créer manuellement `admins/<uid>` dans Firestore pour chaque administrateur.
+
 ## Limites connues
 
-- Les règles ne vérifient pas le chevauchement de dates (transaction côté application).
-- N'importe quel utilisateur connecté peut créer une notification pour un autre.
+- Le chevauchement des dates est vérifié à l'acceptation, hors transaction atomique.
+- Tout utilisateur connecté peut créer une notification pour un autre.
+- Les notifications push automatiques lorsque l'application est fermée ne sont pas envoyées ; seuls les messages dans l'application sont livrés. Les cas FCM se testent depuis la console Firebase.
+- La suspension est appliquée par l'interface mobile, pas par les règles Firestore.
+- Les tableaux administrateur affichent au maximum 200 lignes, sans pagination.
+- Firestore garde les écritures hors ligne en file. Le délai de 15 secondes affiche une erreur, mais l'écriture peut partir au retour du réseau et un nouvel essai de création peut la dupliquer.
 - Les images supprimées restent sur Cloudinary (suppression impossible sans serveur).
-- Preset Cloudinary non signé : quota exposé en cas d'abus.
+- Le preset Cloudinary non signé expose le quota en cas d'abus.

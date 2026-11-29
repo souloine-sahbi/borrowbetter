@@ -819,4 +819,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get adminActiviteRecente => 'نشاط الطلبات — آخر 6 أشهر';
+
+  @override
+  String get suspenduTitre => 'الحساب معلّق';
+
+  @override
+  String get suspenduTexte => 'تم تعليق حسابك من قبل مدير.';
 }

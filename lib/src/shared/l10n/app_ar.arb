@@ -267,5 +267,7 @@
   "adminStatSignalements": "البلاغات المفتوحة",
   "adminRapportCategories": "الأغراض حسب الفئة",
   "adminRapportDemandes": "الطلبات حسب الحالة",
-  "adminActiviteRecente": "نشاط الطلبات — آخر 6 أشهر"
+  "adminActiviteRecente": "نشاط الطلبات — آخر 6 أشهر",
+  "suspenduTitre": "الحساب معلّق",
+  "suspenduTexte": "تم تعليق حسابك من قبل مدير."
 }
