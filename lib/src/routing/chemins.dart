@@ -3,6 +3,7 @@ abstract final class Chemins {
   static const recherche = '/recherche';
   static const demandes = '/demandes';
   static const notifications = '/notifications';
+  static const avis = '/avis/:uid';
   static const profil = '/profil';
   static const modifierProfil = '/profil/modifier';
   static const parametres = '/parametres';
@@ -23,6 +24,7 @@ abstract final class Chemins {
   static String editerObjet(String id) => '/objet/$id/modifier';
   static String nouvelleDemande(String objetId) => '/objet/$objetId/demander';
   static String detailDemande(String id) => '/demande/$id';
+  static String avisDe(String uid) => '/avis/$uid';
   static String signalerObjet(String id) => Uri(
     path: signalement,
     queryParameters: {'type': 'objet', 'id': id},
