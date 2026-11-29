@@ -5,6 +5,7 @@ import 'package:borrowbetter/src/features/auth/presentation/ecran_inscription.da
 import 'package:borrowbetter/src/features/demandes/presentation/ecran_demande.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/ecran_demandes.dart';
 import 'package:borrowbetter/src/features/demandes/presentation/ecran_detail_demande.dart';
+import 'package:borrowbetter/src/features/notifications/presentation/ecran_notifications.dart';
 import 'package:borrowbetter/src/features/objets/domain/objet.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_detail_objet.dart';
 import 'package:borrowbetter/src/features/objets/presentation/ecran_modifier_objet.dart';
@@ -81,6 +82,10 @@ final routeurProvider = Provider<GoRouter>((ref) {
         path: Chemins.demande,
         builder: (context, state) =>
             EcranDetailDemande(id: state.pathParameters['id']!),
+      ),
+      GoRoute(
+        path: Chemins.notifications,
+        builder: (context, state) => const EcranNotifications(),
       ),
       GoRoute(
         path: Chemins.objet,
