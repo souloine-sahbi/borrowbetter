@@ -29,3 +29,7 @@ class DatesInvalides extends Failure {
 class ConflitDeDisponibilite extends Failure {
   const new();
 }
+
+class AvisDejaDonne extends Failure {
+  const new();
+}
