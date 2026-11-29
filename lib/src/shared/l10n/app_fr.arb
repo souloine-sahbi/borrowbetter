@@ -288,5 +288,7 @@
   "adminStatSignalements": "Signalements ouverts",
   "adminRapportCategories": "Objets par catégorie",
   "adminRapportDemandes": "Demandes par statut",
-  "adminActiviteRecente": "Activité des demandes — 6 derniers mois"
+  "adminActiviteRecente": "Activité des demandes — 6 derniers mois",
+  "suspenduTitre": "Compte suspendu",
+  "suspenduTexte": "Votre compte a été suspendu par un administrateur."
 }

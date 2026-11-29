@@ -8,6 +8,7 @@ abstract final class Chemins {
   static const modifierProfil = '/profil/modifier';
   static const parametres = '/parametres';
   static const connexion = '/connexion';
+  static const suspendu = '/suspendu';
   static const inscription = '/inscription';
   static const splash = '/splash';
   static const nouvelObjet = '/objets/nouveau';

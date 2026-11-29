@@ -1623,6 +1623,18 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Activité des demandes — 6 derniers mois'**
   String get adminActiviteRecente;
+
+  /// No description provided for @suspenduTitre.
+  ///
+  /// In fr, this message translates to:
+  /// **'Compte suspendu'**
+  String get suspenduTitre;
+
+  /// No description provided for @suspenduTexte.
+  ///
+  /// In fr, this message translates to:
+  /// **'Votre compte a été suspendu par un administrateur.'**
+  String get suspenduTexte;
 }
 
 class _AppLocalizationsDelegate

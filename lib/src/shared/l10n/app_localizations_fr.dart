@@ -828,4 +828,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get adminActiviteRecente => 'Activité des demandes — 6 derniers mois';
+
+  @override
+  String get suspenduTitre => 'Compte suspendu';
+
+  @override
+  String get suspenduTexte =>
+      'Votre compte a été suspendu par un administrateur.';
 }
